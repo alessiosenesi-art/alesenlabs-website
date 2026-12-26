@@ -87,9 +87,9 @@
 <circle cx="450" cy="310" r="91" fill="url(#coreFill)" stroke="#a0fff0" stroke-width="2.4" filter="url(#lineGlow)"/>
 <circle cx="450" cy="310" r="72" stroke="#63daca" stroke-opacity=".42" stroke-width="1.4"/>
 <g filter="url(#markGlow)">
-  <path d="M386 333 399 306Q401 302 405 302H423Q428 302 425 307L412 334Q410 338 406 338H391Q384 338 386 333Z" fill="url(#markFill)" opacity=".86"/>
-  <path d="M425 333 444 290Q446 285 451 285H469Q474 285 471 290L452 334Q450 339 445 339H431Q422 339 425 333Z" fill="url(#markFill)" opacity=".94"/>
-  <path d="M464 333 491 270Q493 265 498 265H516Q521 265 518 270L491 334Q489 339 484 339H470Q461 339 464 333Z" fill="url(#markFill)"/>
+  <path d="M402 335 415 305Q416 302 420 302H429Q433 302 431 306L418 336Q417 339 413 339H405Q400 339 402 335Z" fill="url(#markFill)" opacity=".86"/>
+  <path d="M438 335 458 286Q459 283 463 283H472Q476 283 474 287L454 336Q453 339 449 339H441Q436 339 438 335Z" fill="url(#markFill)" opacity=".94"/>
+  <path d="M474 335 500 270Q501 267 505 267H514Q518 267 516 271L490 336Q489 339 485 339H477Q472 339 474 335Z" fill="url(#markFill)"/>
 </g>
 
 <!-- Four deliberate orbital junctions, aligned to the card corners -->
@@ -106,7 +106,7 @@
   <rect x="106" y="101" width="228" height="76" rx="17" stroke="#c0fff4" stroke-opacity=".10"/>
   <path d="M126 101H314" stroke="#a5fff0" stroke-opacity=".22" stroke-width="1.1"/>
   <rect x="122" y="116" width="46" height="46" rx="12" fill="url(#iconFill)" stroke="#66dfcf" stroke-opacity=".14"/>
-  <g transform="translate(131 122)" stroke="#80f2df" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <g transform="translate(127 120)" stroke="#80f2df" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
     <circle cx="14" cy="7" r="3.6"/><circle cx="4.5" cy="11" r="2.8"/><circle cx="23.5" cy="11" r="2.8"/>
     <path d="M6.5 31V28.5a7.5 7.5 0 0 1 15 0V31M0 29v-2a4.8 4.8 0 0 1 6-4.6M28 29v-2a4.8 4.8 0 0 0-6-4.6"/>
   </g>
@@ -121,7 +121,7 @@
   <rect x="616" y="125" width="218" height="76" rx="17" stroke="#c0fff4" stroke-opacity=".10"/>
   <path d="M636 125H815" stroke="#a5fff0" stroke-opacity=".22" stroke-width="1.1"/>
   <rect x="632" y="140" width="46" height="46" rx="12" fill="url(#iconFill)" stroke="#66dfcf" stroke-opacity=".14"/>
-  <g transform="translate(641 147)" stroke="#80f2df" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <g transform="translate(636 140)" stroke="#80f2df" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
     <path d="M4 23V15A11 11 0 0 1 26 15V23"/>
     <rect x="1" y="20" width="6" height="10" rx="2.5"/><rect x="23" y="20" width="6" height="10" rx="2.5"/>
     <path d="M26 29C25 35 20 37 15 37H13"/>
@@ -138,8 +138,8 @@
   <rect x="79" y="343" width="223" height="80" rx="17" stroke="#c0fff4" stroke-opacity=".10"/>
   <path d="M99 343H282" stroke="#a5fff0" stroke-opacity=".22" stroke-width="1.1"/>
   <rect x="95" y="360" width="46" height="46" rx="12" fill="url(#iconFill)" stroke="#66dfcf" stroke-opacity=".14"/>
-  <g transform="translate(106 370)" fill="#80f2df">
-    <rect x="0" y="19" width="7" height="17" rx="1.8"/><rect x="13" y="11" width="7" height="25" rx="1.8"/><rect x="26" y="1" width="7" height="35" rx="1.8"/>
+  <g transform="translate(102 367)" fill="#80f2df">
+    <rect x="0" y="18" width="7" height="14" rx="1.8"/><rect x="12" y="10" width="7" height="22" rx="1.8"/><rect x="24" y="0" width="7" height="32" rx="1.8"/>
   </g>
   <text x="156" y="375" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="15" font-weight="700">Data &amp;</text>
   <text x="156" y="394" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="15" font-weight="700">Performance</text>
@@ -152,7 +152,7 @@
   <rect x="597" y="359" width="233" height="80" rx="17" stroke="#c0fff4" stroke-opacity=".10"/>
   <path d="M617 359H810" stroke="#a5fff0" stroke-opacity=".22" stroke-width="1.1"/>
   <rect x="613" y="376" width="46" height="46" rx="12" fill="url(#iconFill)" stroke="#66dfcf" stroke-opacity=".14"/>
-  <g transform="translate(624 386)" stroke="#80f2df" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none">
+  <g transform="translate(618 381)" stroke="#80f2df" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none">
     <path d="m12 0 22 12-22 12L0 12Z"/><path d="m0 22 12 7 12-7M0 29l12 7 12-7"/>
   </g>
   <text x="674" y="391" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="15" font-weight="700">Technology &amp;</text>
