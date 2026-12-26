@@ -159,3 +159,21 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
   .approach-grid{grid-template-columns:1fr}
   .approach-grid article{padding:21px}
 }
+
+/* Five expertise areas: three balanced cards followed by two wider cards */
+.expertise-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:15px}
+.expertise-card{grid-column:span 2;min-height:310px}
+.expertise-card:nth-child(4),.expertise-card:nth-child(5){grid-column:span 3}
+.expertise-card p{min-height:82px}
+.expertise-card h3{max-width:290px;line-height:1.25}
+@media(max-width:1050px){
+  .expertise-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .expertise-card,.expertise-card:nth-child(4),.expertise-card:nth-child(5){grid-column:auto}
+  .expertise-card:last-child{grid-column:1/-1}
+}
+@media(max-width:600px){
+  .expertise-grid{grid-template-columns:1fr}
+  .expertise-card,.expertise-card:nth-child(4),.expertise-card:nth-child(5),.expertise-card:last-child{grid-column:auto;min-height:260px}
+  .expertise-card p{min-height:0}
+}
+.mode-tab{font-family:var(--font)}
