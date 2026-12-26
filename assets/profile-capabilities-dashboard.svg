@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 560" fill="none" role="img" aria-labelledby="title desc">
+<title id="title">Professional capabilities dashboard</title>
+<desc id="desc">Four aligned glass panels present Operations and Leadership, Customer Experience, Data and Performance, and Technology and Innovation.</desc>
+<defs>
+ <linearGradient id="frame" x1="52" y1="30" x2="760" y2="530" gradientUnits="userSpaceOnUse">
+  <stop stop-color="#17394B" stop-opacity=".98"/><stop offset=".52" stop-color="#0E2638" stop-opacity=".98"/><stop offset="1" stop-color="#091B2B" stop-opacity=".98"/>
+ </linearGradient>
+ <linearGradient id="edge" x1="55" y1="38" x2="755" y2="520" gradientUnits="userSpaceOnUse">
+  <stop stop-color="#7DEBDD" stop-opacity=".7"/><stop offset=".48" stop-color="#5CAFC5" stop-opacity=".32"/><stop offset="1" stop-color="#759BE0" stop-opacity=".48"/>
+ </linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+  <stop stop-color="#17364A" stop-opacity=".92"/><stop offset="1" stop-color="#0D2435" stop-opacity=".96"/>
+ </linearGradient>
+ <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+  <stop stop-color="#9AFAE8"/><stop offset=".55" stop-color="#4ADCCB"/><stop offset="1" stop-color="#279FAE"/>
+ </linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+  <stop stop-color="#82C8E8"/><stop offset="1" stop-color="#718CE0"/>
+ </linearGradient>
+ <radialGradient id="backGlow" cx="50%" cy="50%" r="50%">
+  <stop stop-color="#36DCC8" stop-opacity=".19"/><stop offset="1" stop-color="#36DCC8" stop-opacity="0"/>
+ </radialGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blur"/>
+  <feOffset dy="16" result="offset"/>
+  <feColorMatrix in="offset" type="matrix" values="0 0 0 0 0 0 0 0 0 0.035 0 0 0 0 0.07 0 0 0 .45 0" result="shadow"/>
+  <feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge>
+ </filter>
+ <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+  <feGaussianBlur stdDeviation="18"/>
+ </filter>
+</defs>
+
+<!-- Soft ambient depth behind a single contained dashboard -->
+<ellipse cx="432" cy="292" rx="395" ry="250" fill="url(#backGlow)"/>
+<ellipse cx="425" cy="292" rx="330" ry="210" stroke="#5DDCCF" stroke-opacity=".10" stroke-width="1.2"/>
+<ellipse cx="425" cy="292" rx="365" ry="235" stroke="#6D9ED7" stroke-opacity=".08" stroke-width="1.2" transform="rotate(-14 425 292)"/>
+<path d="M92 482C205 535 608 545 730 469" stroke="#4ADCCB" stroke-opacity=".10" stroke-width="2" filter="url(#softGlow)"/>
+
+<g filter="url(#shadow)">
+ <rect x="34" y="24" width="752" height="500" rx="27" fill="url(#frame)" stroke="url(#edge)" stroke-width="1.6"/>
+ <path d="M62 25H748" stroke="#C1FFF5" stroke-opacity=".17" stroke-width="1.2"/>
+ <path d="M62 103H758" stroke="#A8D9DD" stroke-opacity=".15"/>
+ <text x="70" y="61" fill="#7BE4D5" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="2.1">WHERE EXPERIENCE CONNECTS</text>
+ <text x="748" y="61" text-anchor="end" fill="#91AAB8" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="1.45">PEOPLE  ·  PROCESS  ·  PERFORMANCE</text>
+
+ <!-- Operations & Leadership -->
+ <g>
+  <rect x="62" y="128" width="337" height="151" rx="17" fill="url(#panel)" stroke="#6DDCCD" stroke-opacity=".33" stroke-width="1.15"/>
+  <path d="M63 147V260" stroke="#63E2D0" stroke-width="3" stroke-linecap="round"/>
+  <rect x="83" y="151" width="55" height="55" rx="13" fill="#164554" stroke="#65DCCA" stroke-opacity=".35"/>
+  <g transform="translate(95 162)" stroke="url(#teal)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+   <circle cx="15" cy="8" r="5"/><circle cx="3.5" cy="13" r="3.5"/><circle cx="26.5" cy="13" r="3.5"/>
+   <path d="M5 34V30a10 10 0 0 1 20 0v4M0 33v-3a6 6 0 0 1 7-5.8M30 33v-3a6 6 0 0 0-7-5.8"/>
+  </g>
+  <text x="158" y="174" fill="#F0F7F7" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Operations &amp;</text>
+  <text x="158" y="198" fill="#F0F7F7" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Leadership</text>
+  <text x="158" y="228" fill="#A3BBC6" font-family="Arial, Helvetica, sans-serif" font-size="12">People leadership · Service delivery</text>
+  <text x="158" y="250" fill="#6FDCCF" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1.2">01 / OPERATIONS</text>
+  <path d="M83 263H377" stroke="#7CCDCB" stroke-opacity=".10"/>
+ </g>
+
+ <!-- Customer Experience -->
+ <g>
+  <rect x="421" y="128" width="337" height="151" rx="17" fill="url(#panel)" stroke="#77B8D7" stroke-opacity=".38" stroke-width="1.15"/>
+  <path d="M422 147V260" stroke="#78B9E0" stroke-width="3" stroke-linecap="round"/>
+  <rect x="442" y="151" width="55" height="55" rx="13" fill="#173D53" stroke="#71B9D9" stroke-opacity=".35"/>
+  <g transform="translate(454 161)" stroke="url(#blue)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+   <path d="M4 23V16a12 12 0 0 1 24 0v7"/><rect x="1" y="22" width="7" height="11" rx="3"/><rect x="24" y="22" width="7" height="11" rx="3"/>
+   <path d="M28 32c-1 6-6 8-12 8h-2"/>
+  </g>
+  <text x="517" y="185" fill="#F0F7F7" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Customer Experience</text>
+  <text x="517" y="218" fill="#A3BBC6" font-family="Arial, Helvetica, sans-serif" font-size="12">NPS · CSAT · KSAT · Quality</text>
+  <text x="517" y="250" fill="#83B9E0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1.2">02 / CUSTOMER</text>
+  <path d="M442 263H736" stroke="#7CAED0" stroke-opacity=".10"/>
+ </g>
+
+ <!-- Data & Performance -->
+ <g>
+  <rect x="62" y="300" width="337" height="151" rx="17" fill="url(#panel)" stroke="#6DDCCD" stroke-opacity=".33" stroke-width="1.15"/>
+  <path d="M63 319V432" stroke="#63E2D0" stroke-width="3" stroke-linecap="round"/>
+  <rect x="83" y="323" width="55" height="55" rx="13" fill="#164554" stroke="#65DCCA" stroke-opacity=".35"/>
+  <g transform="translate(96 334)" fill="url(#teal)">
+   <rect x="0" y="22" width="8" height="21" rx="2"/><rect x="14" y="12" width="8" height="31" rx="2"/><rect x="28" y="0" width="8" height="43" rx="2"/>
+  </g>
+  <text x="158" y="347" fill="#F0F7F7" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Data &amp; Performance</text>
+  <text x="158" y="380" fill="#A3BBC6" font-family="Arial, Helvetica, sans-serif" font-size="12">Dashboards · KPI analysis · Insights</text>
+  <text x="158" y="422" fill="#6FDCCF" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1.2">03 / ANALYTICS</text>
+  <path d="M83 435H377" stroke="#7CCDCB" stroke-opacity=".10"/>
+ </g>
+
+ <!-- Technology & Innovation -->
+ <g>
+  <rect x="421" y="300" width="337" height="151" rx="17" fill="url(#panel)" stroke="#7E9DE0" stroke-opacity=".38" stroke-width="1.15"/>
+  <path d="M422 319V432" stroke="#8A9CE7" stroke-width="3" stroke-linecap="round"/>
+  <rect x="442" y="323" width="55" height="55" rx="13" fill="#253C5A" stroke="#819EE0" stroke-opacity=".38"/>
+  <g transform="translate(453 335)" stroke="url(#blue)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none">
+   <rect x="3" y="2" width="30" height="30" rx="6"/><path d="M10 -4v6M18 -4v6M26 -4v6M10 32v6M18 32v6M26 32v6M-3 10h6M-3 18h6M-3 26h6M33 10h6M33 18h6M33 26h6"/>
+   <path d="m12 22 5-10 5 10 5-10" opacity=".8"/>
+  </g>
+  <text x="517" y="347" fill="#F0F7F7" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Technology &amp; Innovation</text>
+  <text x="517" y="380" fill="#A3BBC6" font-family="Arial, Helvetica, sans-serif" font-size="12">Applied AI · Automation · Products</text>
+  <text x="517" y="422" fill="#86A0E4" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1.2">04 / INNOVATION</text>
+  <path d="M442 435H736" stroke="#8A9CE7" stroke-opacity=".10"/>
+ </g>
+
+ <path d="M63 485H757" stroke="#A8D9DD" stroke-opacity=".14"/>
+ <text x="70" y="502" fill="#93ACB8" font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="1.35">CONNECTING CUSTOMER OUTCOMES WITH BUSINESS PERFORMANCE</text>
+ <text x="748" y="502" text-anchor="end" fill="#69DCCF" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1.2">17+ YEARS</text>
+</g>
+</svg>
