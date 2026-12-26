@@ -29,3 +29,39 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
   .hero h1{font-size:clamp(48px,12vw,58px);letter-spacing:-3.2px}
   .hero-art{margin-top:24px}
 }
+
+/* Career journey and expanded professional expertise */
+.journey{padding-top:104px;padding-bottom:104px}
+.journey .section-head{margin-bottom:38px}
+.journey-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:38px;align-items:stretch}
+.journey-item{position:relative;min-width:0;min-height:290px;padding:27px 21px 24px;border:1px solid var(--line);border-radius:9px;background:linear-gradient(155deg,rgba(16,39,55,.88),rgba(9,27,42,.82));box-shadow:0 16px 38px rgba(0,0,0,.12);overflow:hidden}
+.journey-item:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,rgba(80,224,203,.85),rgba(126,176,220,.12))}
+.journey-item:after{content:"";position:absolute;right:-50px;bottom:-75px;width:150px;height:150px;border-radius:50%;background:rgba(48,173,165,.055);filter:blur(20px);pointer-events:none}
+.journey-current{background:linear-gradient(155deg,rgba(20,62,69,.82),rgba(9,29,43,.9));border-color:rgba(80,224,203,.28)}
+.journey-period{display:inline-block;margin-bottom:19px;color:var(--teal);font:700 10px var(--display);letter-spacing:1.35px;text-transform:uppercase}
+.journey-item h3{font:600 18px/1.26 var(--display);letter-spacing:-.35px;margin:0 0 11px;min-height:46px;color:#edf5f5}
+.journey-employer{display:block;color:#a6c1ca;font-size:10px;line-height:1.45;margin-bottom:17px}
+.journey-item p{position:relative;z-index:1;color:#9fb2bc;font-size:12px;line-height:1.75;margin:0}
+.expertise-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:15px}
+.expertise-card{grid-column:span 2;min-height:320px}
+.expertise-card:nth-child(4),.expertise-card:nth-child(5){grid-column:span 3}
+.expertise-card p{min-height:88px;font-size:12px;line-height:1.8}
+.expertise-card h3{max-width:290px;line-height:1.25}
+.expertise-card.highlighted{background:linear-gradient(145deg,rgba(24,73,76,.58),rgba(13,34,49,.8));border-color:rgba(80,224,203,.32)}
+@media(max-width:1050px){
+  .journey-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .journey-item{min-height:250px}
+  .expertise-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .expertise-card,.expertise-card:nth-child(4),.expertise-card:nth-child(5){grid-column:auto}
+  .expertise-card:last-child{grid-column:span 2}
+}
+@media(max-width:600px){
+  .journey{padding-top:78px;padding-bottom:78px}
+  .journey-grid{grid-template-columns:1fr;gap:12px;margin-top:28px}
+  .journey-item{min-height:0;padding:24px 20px}
+  .journey-item h3{min-height:0;font-size:18px}
+  .journey-item p{font-size:12px}
+  .expertise-grid{grid-template-columns:1fr;gap:12px}
+  .expertise-card,.expertise-card:nth-child(4),.expertise-card:nth-child(5),.expertise-card:last-child{grid-column:auto;min-height:260px}
+  .expertise-card p{min-height:0}
+}
