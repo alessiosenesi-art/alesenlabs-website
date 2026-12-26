@@ -22,3 +22,39 @@
 @media(max-width:1100px) and (min-width:851px){.orbit-card{width:178px;padding:11px}.orbit-card b{font-size:10px}.orbit-card small{font-size:8px}.orbit-system{height:460px}}
 @media(max-width:850px){.hero-art{max-width:600px;margin:20px auto 0}.orbit-system{height:520px}}
 @media(max-width:600px){.hero-art{height:auto;margin:18px auto 0;padding-bottom:0}.orbit-system{height:390px;max-width:440px}.orbit-center{width:118px;height:118px;gap:8px}.center-mark{height:38px;gap:4px}.center-mark i{width:12px}.center-mark i:nth-child(1){height:19px}.center-mark i:nth-child(2){height:29px}.center-mark i:nth-child(3){height:38px}.center-caption{font-size:6px;letter-spacing:1.3px}.orbit-card{width:46%;min-height:64px;padding:8px 7px;gap:7px;border-radius:9px}.orbit-card b{font-size:9px}.orbit-card small{font-size:7px;margin-top:3px}.orbit-icon{flex-basis:25px;width:25px;height:25px;font-size:16px;border-radius:7px}.orbit-card-one{top:1%;left:0}.orbit-card-two{top:1%;right:0}.orbit-card-three{bottom:1%;left:0}.orbit-card-four{bottom:1%;right:0}.orbit-footer{margin-top:5px;gap:7px}.orbit-footer strong{font-size:10px;letter-spacing:1.2px}.orbit-footer span{font-size:6px;letter-spacing:1.1px}}
+
+/* Hero refinement: restore the visual scale and balance of the approved concept */
+@media(min-width:1101px){
+  .hero.wrap{width:min(1440px,calc(100% - 96px));grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:54px}
+  .hero-copy{max-width:690px}
+  .hero h1{font-size:clamp(64px,5.2vw,82px);letter-spacing:-4.8px;max-width:760px}
+  .hero-art{width:100%;max-width:700px;justify-self:end}
+  .orbit-system{height:620px;max-width:680px}
+  .orbit-card{width:230px;min-height:88px;padding:15px 16px;gap:13px}
+  .orbit-card b{font-size:12px}
+  .orbit-card small{font-size:10px}
+  .orbit-icon{width:36px;height:36px;flex-basis:36px;font-size:21px}
+  .orbit-card-one{top:7%;left:-1%}.orbit-card-two{top:16%;right:-1%}
+  .orbit-card-three{bottom:16%;left:-2%}.orbit-card-four{bottom:6%;right:-1%}
+  .orbit-center{width:194px;height:194px;box-shadow:0 0 78px rgba(80,224,203,.22),inset 0 0 45px rgba(80,224,203,.14)}
+  .center-mark{transform:skew(-22deg) scale(1.12)}
+}
+@media(min-width:851px) and (max-width:1100px){
+  .hero{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:24px}
+  .hero h1{font-size:clamp(54px,5.4vw,68px);letter-spacing:-3.8px}
+  .orbit-system{height:480px}
+  .orbit-card{width:180px;padding:10px}
+  .orbit-card b{font-size:10px}
+  .orbit-card small{font-size:8px}
+}
+@media(min-width:601px) and (max-width:850px){
+  .hero h1{font-size:clamp(58px,8vw,76px);letter-spacing:-4px;max-width:720px}
+  .hero-art{width:100%;max-width:660px}
+  .orbit-system{height:580px;max-width:640px}
+  .orbit-card{width:220px}
+  .orbit-card b{font-size:12px}.orbit-card small{font-size:10px}
+}
+@media(max-width:600px){
+  .hero h1{font-size:clamp(48px,12vw,58px);letter-spacing:-3.2px}
+  .orbit-system{height:410px;max-width:460px}
+}
