@@ -466,3 +466,63 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
   .capabilities-visual{width:calc(100% + 10px);margin-left:-5px}
   .hero-art{margin-top:20px}
 }
+
+/* Refined hero composition: layered glass modules with soft dimensional depth */
+.capabilities-visual{
+  width:calc(100% + 24px);
+  max-width:900px;
+  margin-left:-12px;
+  position:relative;
+  isolation:isolate;
+}
+.capabilities-visual:before{
+  inset:7% 4% 5%;
+  background:
+    radial-gradient(ellipse at 48% 48%,rgba(44,194,174,.18),transparent 47%),
+    radial-gradient(ellipse at 80% 22%,rgba(91,135,210,.13),transparent 45%);
+  filter:blur(35px);
+}
+.capabilities-visual:after{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  left:13%;
+  right:8%;
+  bottom:3%;
+  height:12%;
+  border-radius:50%;
+  background:rgba(42,186,172,.11);
+  filter:blur(28px);
+}
+.capabilities-artwork{
+  transform:perspective(1400px) rotateY(-2deg) rotateX(1deg);
+  transform-origin:center;
+  filter:drop-shadow(0 28px 34px rgba(0,0,0,.26)) drop-shadow(0 4px 12px rgba(40,190,177,.08));
+}
+
+/* Digital Products tab uses the supplied AleSenLabs chip artwork */
+.mode-tab-icon.mode-tab-asl{
+  width:48px;height:44px;flex:0 0 48px;
+  border:0!important;border-radius:0!important;
+  background:transparent!important;box-shadow:none!important;
+}
+.mode-tab-icon.mode-tab-asl img{
+  display:block;width:46px;height:42px;object-fit:contain;
+  border-radius:0;background:transparent;
+  filter:drop-shadow(0 4px 8px rgba(0,0,0,.28));
+}
+@media(min-width:1450px){
+  .capabilities-visual{max-width:920px}
+}
+@media(max-width:1100px) and (min-width:851px){
+  .capabilities-visual{width:100%;margin-left:0;max-width:640px}
+}
+@media(max-width:850px){
+  .capabilities-visual{width:100%;margin-left:0;max-width:760px}
+}
+@media(max-width:600px){
+  .capabilities-visual{width:calc(100% + 8px);margin-left:-4px}
+  .capabilities-artwork{transform:none}
+  .mode-tab-icon.mode-tab-asl{width:31px;height:29px;flex-basis:31px}
+  .mode-tab-icon.mode-tab-asl img{width:31px;height:29px}
+}
