@@ -30,11 +30,11 @@
   </header>
   <div class="mode-switch wrap" role="tablist" aria-label="Choose a site area">
       <button class="mode-tab is-active" id="tab-profile" type="button" role="tab" aria-selected="true" aria-controls="profile-view" data-view="profile">
-        <span class="mode-tab-icon" aria-hidden="true">◎</span>
+        <span class="mode-tab-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="9" r="5.3"/><path d="M5.5 27c.5-5.3 4.2-8.3 10.5-8.3s10 3 10.5 8.3"/></svg></span>
         <span class="mode-tab-copy"><strong>Professional Profile</strong><small>Operations · CX · Leadership</small></span>
       </button>
       <button class="mode-tab" id="tab-products" type="button" role="tab" aria-selected="false" aria-controls="products-view" data-view="products">
-        <span class="mode-tab-icon" aria-hidden="true">◇</span>
+        <span class="mode-tab-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="m16 3 12 6.7L16 16.4 4 9.7 16 3Z"/><path d="m4 16.3 12 6.8 12-6.8M4 23.2 16 30l12-6.8"/></svg></span>
         <span class="mode-tab-copy"><strong>Digital Products</strong><small>Products · Technology · Innovation</small></span>
       </button>
     </div>
@@ -135,26 +135,73 @@
             <div class="actions"><a class="btn primary" href="#products">Explore the products <span>↓</span></a><a class="quiet-link" href="#approach">My approach <span>↘</span></a></div>
           </div>
           <div class="product-visual" aria-hidden="true">
-            <div class="product-visual-orbit"></div>
-            <div class="product-visual-window"><span class="visual-window-top"><i></i><i></i><i></i></span><div class="visual-window-grid"><b>POCKETLY</b><b>FOCUSFLOW</b><b>NOTES</b><b>PLANNING</b></div></div>
-            <div class="product-visual-phone"><span class="visual-phone-mark">✳</span><small>IDEAS<br>IN MOTION</small></div>
+            <div class="product-visual-orbit orbit-back"></div>
+            <div class="product-visual-orbit orbit-front"></div>
+            <div class="device-laptop">
+              <div class="laptop-screen-shell">
+                <div class="laptop-screen">
+                  <div class="laptop-topbar">
+                    <div class="laptop-brand"><img src="/assets/products/alesenlabs-mark.webp" alt=""><span>AleSenLabs</span></div>
+                    <div class="laptop-search"></div>
+                    <div class="laptop-top-actions"><i></i><i></i></div>
+                  </div>
+                  <div class="laptop-workspace">
+                    <div class="laptop-rail"><i>⌂</i><i>▦</i><i>▤</i><i>⚙</i></div>
+                    <div class="laptop-apps">
+                      <div class="laptop-app app-focusflow"><img src="/assets/products/focusflow-mark.webp" alt=""><strong>FocusFlow</strong><small>Productivity</small></div>
+                      <div class="laptop-app app-pocketly"><img src="/assets/products/pocketly-mark.webp" alt=""><strong>Pocketly</strong><small>Personal finance</small></div>
+                      <div class="laptop-app app-alesenlabs"><img src="/assets/products/alesenlabs-mark.webp" alt=""><strong>AleSenLabs</strong><small>Product studio</small></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="laptop-base"><span></span></div>
+            </div>
+            <div class="device-phone">
+              <div class="phone-screen">
+                <div class="phone-notch"></div>
+                <div class="phone-label">YOUR PRODUCTS</div>
+                <div class="phone-app"><img src="/assets/products/focusflow-mark.webp" alt=""><span>FocusFlow</span></div>
+                <div class="phone-app"><img src="/assets/products/pocketly-mark.webp" alt=""><span>Pocketly</span></div>
+                <div class="phone-app"><img src="/assets/products/alesenlabs-mark.webp" alt=""><span>AleSenLabs</span></div>
+                <div class="phone-home"></div>
+              </div>
+            </div>
           </div>
         </section>
         <section class="section wrap product-section" id="products">
           <div class="kicker">01 / SELECTED PRODUCTS</div>
           <div class="section-head"><h2>Ideas taking<br><span class="muted">digital shape.</span></h2><p>Independent applications built around everyday needs, with a focus on practical features and connected experiences.</p></div>
-          <div class="product-cards">
-            <article class="product-card">
-              <div class="product-card-head"><span class="product-mark pocketly-mark">P</span><div><span class="product-type">PERSONAL FINANCE</span><h3>Pocketly</h3></div><span class="product-number">01</span></div>
-              <p>Take control of your money without linking your bank account. Pocketly brings personal and household budgeting, expense splitting, net worth tracking and bill reminders into one place.</p>
+          <div class="product-cards product-cards-three">
+            <article class="product-card product-card-focusflow">
+              <div class="product-card-head">
+                <img class="product-card-wordmark" src="/assets/products/focusflow-wordmark.svg" alt="FocusFlow">
+                <span class="product-number">01</span>
+              </div>
+              <span class="product-type">PRODUCTIVITY WORKSPACE</span>
+              <p>A connected workspace for tasks, calendar, notes and planning, integrated with Google services.</p>
+              <div class="product-tags"><span>Tasks</span><span>Calendar</span><span>Notes</span><span>Google integration</span></div>
+              <a class="inline-link" href="https://focusflow.alesenlabs.com">Explore FocusFlow <span>↗</span></a>
+            </article>
+            <article class="product-card product-card-pocketly">
+              <div class="product-card-head">
+                <img class="product-card-mark pocketly-product-mark" src="/assets/products/pocketly-mark.webp" alt="">
+                <div><span class="product-type">PERSONAL FINANCE</span><h3>Pocketly</h3></div>
+                <span class="product-number">02</span>
+              </div>
+              <p>Take control of your money without linking your bank account: budgets, shared expenses, net worth and bill reminders.</p>
               <div class="product-tags"><span>Budgets</span><span>Expense splitting</span><span>Net worth</span><span>Bill reminders</span></div>
               <a class="inline-link" href="https://pocketly.alesenlabs.com">Explore Pocketly <span>↗</span></a>
             </article>
-            <article class="product-card">
-              <div class="product-card-head"><span class="product-mark focusflow-mark">F</span><div><span class="product-type">PRODUCTIVITY WORKSPACE</span><h3>FocusFlow</h3></div><span class="product-number">02</span></div>
-              <p>A connected productivity workspace that brings tasks, calendar, notes and planning together, with Google services integration.</p>
-              <div class="product-tags"><span>Tasks</span><span>Calendar</span><span>Notes</span><span>Google integration</span></div>
-              <a class="inline-link" href="https://focusflow.alesenlabs.com">Explore FocusFlow <span>↗</span></a>
+            <article class="product-card product-card-studio">
+              <div class="product-card-head">
+                <img class="product-card-mark studio-product-mark" src="/assets/products/alesenlabs-mark.webp" alt="">
+                <div><span class="product-type">INDEPENDENT PRODUCT STUDIO</span><h3>AleSenLabs</h3></div>
+                <span class="product-number">03</span>
+              </div>
+              <p>The space behind these products: exploring applied AI, automation and useful digital tools built around real needs.</p>
+              <div class="product-tags"><span>Applied AI</span><span>Automation</span><span>Product design</span><span>Experiments</span></div>
+              <a class="inline-link" href="#approach">Explore the studio <span>↗</span></a>
             </article>
           </div>
         </section>
