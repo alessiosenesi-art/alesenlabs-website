@@ -66,7 +66,7 @@
  <path d="M391 278 391 287 424 302 424 292 391 278Z" fill="#174657"/>
  <path d="M424 292 459 271 459 280 424 302 424 292Z" fill="#205566"/>
 </g>
-<text x="426" y="398" text-anchor="middle" fill="#A4C6D0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="700" letter-spacing="2.1">PEOPLE · PROCESS · PERFORMANCE</text>
+
 
 <!-- Operations and leadership: upper left -->
 <g filter="url(#panelShadow)">
@@ -120,11 +120,7 @@
  <path d="M536 393H796" stroke="#E3F6FF" stroke-opacity=".15"/>
  <path d="M517 411V503" stroke="#8B9CE7" stroke-width="2.6" stroke-linecap="round"/>
  <rect x="538" y="417" width="50" height="50" rx="13" fill="#253C5A" stroke="#839EE5" stroke-opacity=".35"/>
- <g transform="translate(549 428)" stroke="url(#periwinkle)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
-  <rect x="5" y="5" width="27" height="27" rx="5"/>
-  <path d="M12 0v5M25 0v5M12 32v5M25 32v5M0 12h5M0 25h5M32 12h5M32 25h5"/>
-  <path d="m13 24 5-12 5 12 5-12" opacity=".8"/>
- </g>
+ <image href="products/alesenlabs-chip-mark.webp" x="541" y="420" width="44" height="44" preserveAspectRatio="xMidYMid meet"/>
  <text x="606" y="442" fill="#F0F8F7" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Technology &amp;</text>
  <text x="606" y="463" fill="#F0F8F7" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Innovation</text>
  <text x="606" y="489" fill="#A8C0CA" font-family="Arial, Helvetica, sans-serif" font-size="10.5">Applied AI · Automation</text>
