@@ -347,3 +347,63 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
   .phone-app span{font-size:5.3px;letter-spacing:-.25px}
   .phone-home{bottom:4px;width:24px;height:2px}
 }
+
+/* Respect the original AleSenLabs chip artwork; no recreated lettering */
+.brand-products img{width:39px;height:36px;object-fit:contain;object-position:center;border-radius:0;background:transparent;filter:none}
+.laptop-brand{display:flex;align-items:center;gap:7px;white-space:nowrap}
+.laptop-brand img{width:26px;height:26px;object-fit:contain;border-radius:0;background:transparent;filter:none}
+.laptop-brand>span{display:flex;flex-direction:column;gap:2px;font:700 10px/1.05 var(--display);color:#e5f4f2}
+.laptop-brand>span small{font:600 5.5px/1 var(--display);letter-spacing:1.15px;color:#7ed9d1}
+.laptop-app-area{height:100%;min-width:0;display:grid;grid-template-rows:auto minmax(0,1fr);gap:8px}
+.laptop-section-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0;padding:0 2px 6px;border-bottom:1px solid rgba(166,212,214,.12)}
+.laptop-section-heading span{color:#7fdcd1;font:700 7px/1 var(--display);letter-spacing:1.15px}
+.laptop-section-heading small{color:#7897a4;font-size:6px;white-space:nowrap}
+.laptop-apps{grid-template-columns:repeat(2,minmax(0,1fr));align-content:stretch;gap:12px;min-height:0}
+.laptop-app{min-height:0;height:100%;max-height:175px}
+.laptop-app img{width:74px;height:74px;object-fit:contain}
+.app-pocketly{background:linear-gradient(145deg,rgba(56,67,48,.65),rgba(26,38,34,.92));border-color:rgba(200,177,106,.28)}
+.app-studio,.app-alesenlabs{display:none!important}
+
+/* On the phone AleSenLabs is the app hub header; only its two products are listed below */
+.phone-brand{width:100%;min-width:0;display:flex;align-items:center;justify-content:center;gap:5px;padding:2px 0 7px;border-bottom:1px solid rgba(137,194,197,.16)}
+.phone-brand img{display:block;width:22px;height:22px;object-fit:contain;flex:0 0 22px;border-radius:0;background:transparent}
+.phone-brand>span{min-width:0;display:flex;flex-direction:column;gap:2px}
+.phone-brand strong{display:block;color:#e5f4f2;font:700 7px/1 var(--display);white-space:nowrap}
+.phone-brand small{display:block;color:#7ed9d1;font:600 4.5px/1 var(--display);letter-spacing:.8px;white-space:nowrap}
+.phone-label{margin:2px 0 1px;color:#83b8bd;font-size:5px;letter-spacing:.75px}
+.phone-app{grid-template-columns:22px minmax(0,1fr);gap:5px;padding:6px 6px}
+.phone-app img{width:22px;height:22px;object-fit:contain}
+.phone-app span{font-size:6.3px;letter-spacing:-.1px;line-height:1.1}
+.studio-mark-wrap img{width:120px;height:120px;object-fit:contain;border-radius:0;background:transparent}
+@media(max-width:850px){
+  .brand-products img{width:35px;height:33px}
+  .laptop-brand img{width:25px;height:25px}
+}
+@media(max-width:600px){
+  .brand-products img{width:32px;height:30px}
+  .laptop-brand img{width:20px;height:20px}
+  .laptop-brand>span{font-size:7px}
+  .laptop-brand>span small{font-size:4px;letter-spacing:.8px}
+  .laptop-workspace{grid-template-columns:15px minmax(0,1fr);gap:6px}
+  .laptop-app-area{gap:5px}
+  .laptop-section-heading{padding-bottom:4px}
+  .laptop-section-heading span{font-size:5px;letter-spacing:.7px}
+  .laptop-section-heading small{font-size:4px}
+  .laptop-apps{gap:5px}
+  .laptop-app{min-height:95px;max-height:115px;padding:6px 3px;gap:5px}
+  .laptop-app img{width:40px;height:40px}
+  .laptop-app strong{font-size:6px}
+  .laptop-app small{font-size:4.7px}
+  .device-phone{width:96px;height:190px;right:-2px;bottom:12px;padding:3px;border-radius:17px}
+  .phone-screen{padding:14px 5px 10px;border-radius:14px;gap:5px}
+  .phone-brand{gap:4px;padding:1px 0 5px}
+  .phone-brand img{width:18px;height:18px;flex-basis:18px}
+  .phone-brand strong{font-size:6px}
+  .phone-brand small{font-size:3.8px;letter-spacing:.55px}
+  .phone-label{font-size:4.3px;letter-spacing:.5px;margin:1px 0}
+  .phone-app{grid-template-columns:18px minmax(0,1fr);gap:4px;padding:5px 4px}
+  .phone-app img{width:18px;height:18px}
+  .phone-app span{font-size:5.5px;letter-spacing:-.15px}
+  .phone-home{bottom:4px;width:23px;height:2px}
+  .studio-mark-wrap img{width:70px;height:70px}
+}
