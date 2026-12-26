@@ -4,7 +4,7 @@ const navGroups=[...document.querySelectorAll('.nav-group')];
 const modeTabs=[...document.querySelectorAll('.mode-tab')];
 const views=[...document.querySelectorAll('.view-panel')];
 
-function setActiveView(viewName){
+function setActiveView(viewName, scroll = true){
   modeTabs.forEach(tab=>{
     const active=tab.dataset.view===viewName;
     tab.classList.toggle('is-active',active);
@@ -25,7 +25,7 @@ function setActiveView(viewName){
     toggle.setAttribute('aria-expanded','false');
     toggle.textContent='☰';
   }
-  window.scrollTo({top:0,behavior:'smooth'});
+  if(scroll) window.scrollTo({top:0,behavior:'smooth'});
 }
 
 modeTabs.forEach((tab,index)=>{
@@ -70,7 +70,7 @@ if('IntersectionObserver' in window){
   items.forEach(item=>item.classList.add('visible'));
 }
 
-setActiveView('profile');
+setActiveView('profile', false);
 
 
 // Links from the profile area can switch directly to the Digital Products tab.
