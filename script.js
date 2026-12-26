@@ -71,3 +71,13 @@ if('IntersectionObserver' in window){
 }
 
 setActiveView('profile');
+
+
+// Links from the profile area can switch directly to the Digital Products tab.
+document.querySelectorAll('[data-open-products]').forEach(link=>{
+  link.addEventListener('click',event=>{
+    event.preventDefault();
+    const productsTab=document.querySelector('[data-view="products"]');
+    if(productsTab) productsTab.click();
+  });
+});
