@@ -3,6 +3,7 @@ const nav=document.querySelector('.nav');
 const navGroups=[...document.querySelectorAll('.nav-group')];
 const modeTabs=[...document.querySelectorAll('.mode-tab')];
 const views=[...document.querySelectorAll('.view-panel')];
+const brandViews=[...document.querySelectorAll('[data-brand-view]')];
 
 function setActiveView(viewName, scroll = true){
   modeTabs.forEach(tab=>{
@@ -18,6 +19,9 @@ function setActiveView(viewName, scroll = true){
   });
   navGroups.forEach(group=>{
     group.hidden=group.dataset.navView!==viewName;
+  });
+  brandViews.forEach(brand=>{
+    brand.hidden=brand.dataset.brandView!==viewName;
   });
   document.body.dataset.activeView=viewName;
   if(nav) nav.classList.remove('open');
