@@ -86,7 +86,7 @@
 <circle cx="450" cy="310" r="96" stroke="#60e9d8" stroke-opacity=".24" stroke-width="15" filter="url(#coreGlow)"/>
 <circle cx="450" cy="310" r="91" fill="url(#coreFill)" stroke="#a0fff0" stroke-width="2.4" filter="url(#lineGlow)"/>
 <circle cx="450" cy="310" r="72" stroke="#63daca" stroke-opacity=".42" stroke-width="1.4"/>
-<g filter="url(#markGlow)" transform="translate(-1.6 10.7) translate(450 310) scale(.82) translate(-450 -310)">
+<g filter="url(#markGlow)" transform="translate(-6.2 5) translate(450 310) scale(.62) translate(-450 -310)">
   <path d="M402 335 415 305Q416 302 420 302H429Q433 302 431 306L418 336Q417 339 413 339H405Q400 339 402 335Z" fill="url(#markFill)" opacity=".86"/>
   <path d="M438 335 458 286Q459 283 463 283H472Q476 283 474 287L454 336Q453 339 449 339H441Q436 339 438 335Z" fill="url(#markFill)" opacity=".94"/>
   <path d="M474 335 500 270Q501 267 505 267H514Q518 267 516 271L490 336Q489 339 485 339H477Q472 339 474 335Z" fill="url(#markFill)"/>
@@ -94,10 +94,10 @@
 
 <!-- Four deliberate orbital junctions, aligned to the card corners -->
 <g filter="url(#nodeGlow)">
-  <circle cx="345" cy="178" r="6.5" fill="#a9fff1"/>
-  <circle cx="608" cy="211" r="6.5" fill="#a9fff1"/>
-  <circle cx="315" cy="340" r="6.5" fill="#a9fff1"/>
-  <circle cx="580" cy="356" r="6.5" fill="#a9fff1"/>
+  <circle cx="313.5" cy="209.5" r="6.5" fill="#b5fff3"/>
+  <circle cx="605.2" cy="117.5" r="6.5" fill="#b5fff3"/>
+  <circle cx="251.3" cy="255.5" r="6.5" fill="#b5fff3"/>
+  <circle cx="586.5" cy="410.5" r="6.5" fill="#b5fff3"/>
 </g>
 
 <!-- Operations and leadership -->
@@ -121,7 +121,7 @@
   <rect x="616" y="125" width="218" height="76" rx="17" stroke="#c0fff4" stroke-opacity=".10"/>
   <path d="M636 125H815" stroke="#a5fff0" stroke-opacity=".22" stroke-width="1.1"/>
   <rect x="632" y="140" width="46" height="46" rx="12" fill="url(#iconFill)" stroke="#66dfcf" stroke-opacity=".14"/>
-  <g transform="translate(639 144) scale(.82)" stroke="#80f2df" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <g transform="translate(643.5 147) scale(.72)" stroke="#80f2df" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
     <path d="M4 23V15A11 11 0 0 1 26 15V23"/>
     <rect x="1" y="20" width="6" height="10" rx="2.5"/><rect x="23" y="20" width="6" height="10" rx="2.5"/>
     <path d="M26 29C25 35 20 37 15 37H13"/>
@@ -152,7 +152,7 @@
   <rect x="597" y="359" width="233" height="80" rx="17" stroke="#c0fff4" stroke-opacity=".10"/>
   <path d="M617 359H810" stroke="#a5fff0" stroke-opacity=".22" stroke-width="1.1"/>
   <rect x="613" y="376" width="46" height="46" rx="12" fill="url(#iconFill)" stroke="#66dfcf" stroke-opacity=".14"/>
-  <g transform="translate(621 385) scale(.82)" stroke="#80f2df" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none">
+  <g transform="translate(623.5 386) scale(.72)" stroke="#80f2df" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none">
     <path d="m12 0 22 12-12 7-12-7 12-7zM0 17l12 7 12-7M0 23l12 7 12-7"/>
   </g>
   <text x="674" y="391" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="15" font-weight="700">Technology &amp;</text>
