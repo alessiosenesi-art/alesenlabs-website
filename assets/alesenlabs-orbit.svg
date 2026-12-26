@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 620" fill="none" role="img" aria-labelledby="title desc">
+<title id="title">AleSenLabs professional orbit</title>
+<desc id="desc">Four illuminated glass panels orbit a glowing central mark: Operations and Leadership, Customer Experience, Data and Performance, and Technology and Innovation.</desc>
+<defs>
+  <radialGradient id="ambient" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#4ce5d1" stop-opacity=".18"/>
+    <stop offset=".48" stop-color="#1b7180" stop-opacity=".10"/>
+    <stop offset="1" stop-color="#071725" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="coreFill" cx="43%" cy="34%" r="75%">
+    <stop offset="0" stop-color="#143f51" stop-opacity=".96"/>
+    <stop offset=".48" stop-color="#0b293b" stop-opacity=".97"/>
+    <stop offset="1" stop-color="#071925" stop-opacity=".98"/>
+  </radialGradient>
+  <linearGradient id="orbitTeal" x1="120" y1="110" x2="760" y2="500" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#5aead7" stop-opacity=".18"/>
+    <stop offset=".38" stop-color="#64f2db"/>
+    <stop offset=".72" stop-color="#32bcae" stop-opacity=".68"/>
+    <stop offset="1" stop-color="#86b7f6" stop-opacity=".72"/>
+  </linearGradient>
+  <linearGradient id="orbitBlue" x1="140" y1="500" x2="760" y2="100" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#70e6d3" stop-opacity=".12"/>
+    <stop offset=".48" stop-color="#6ccdc8" stop-opacity=".82"/>
+    <stop offset="1" stop-color="#8cb8f7" stop-opacity=".56"/>
+  </linearGradient>
+  <linearGradient id="cardStroke" x1="55" y1="80" x2="840" y2="540" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#69eadb" stop-opacity=".92"/>
+    <stop offset=".5" stop-color="#6ab7cb" stop-opacity=".42"/>
+    <stop offset="1" stop-color="#6ce8d8" stop-opacity=".65"/>
+  </linearGradient>
+  <linearGradient id="cardFill" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#102d40" stop-opacity=".97"/>
+    <stop offset="1" stop-color="#0a2031" stop-opacity=".98"/>
+  </linearGradient>
+  <linearGradient id="iconFill" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#1b5b65" stop-opacity=".94"/>
+    <stop offset="1" stop-color="#123b4b" stop-opacity=".94"/>
+  </linearGradient>
+  <linearGradient id="markFill" x1="405" y1="255" x2="510" y2="375" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#a3ffe9"/>
+    <stop offset=".45" stop-color="#54e5d0"/>
+    <stop offset="1" stop-color="#169f9b"/>
+  </linearGradient>
+  <filter id="cardShadow" x="-30%" y="-40%" width="160%" height="190%" color-interpolation-filters="sRGB">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="13" result="blur"/>
+    <feOffset dy="12" result="offset"/>
+    <feColorMatrix in="offset" type="matrix" values="0 0 0 0 0.0 0 0 0 0 0.07 0 0 0 0 0.12 0 0 0 .50 0" result="shadow"/>
+    <feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="cardGlow" x="-35%" y="-35%" width="170%" height="180%" color-interpolation-filters="sRGB">
+    <feGaussianBlur stdDeviation="4" result="blur"/>
+    <feComposite in="blur" in2="SourceGraphic" operator="out" result="halo"/>
+    <feColorMatrix in="halo" type="matrix" values="0 0 0 0 .18 0 0 0 0 .88 0 0 0 0 .8 0 0 0 .48 0" result="tint"/>
+    <feMerge><feMergeNode in="tint"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="lineGlow" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB">
+    <feGaussianBlur stdDeviation="5" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="nodeGlow" x="-300%" y="-300%" width="700%" height="700%" color-interpolation-filters="sRGB">
+    <feGaussianBlur stdDeviation="7" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="coreGlow" x="-100%" y="-100%" width="300%" height="300%" color-interpolation-filters="sRGB">
+    <feGaussianBlur stdDeviation="17" result="blur"/>
+    <feColorMatrix in="blur" type="matrix" values="0 0 0 0 .15 0 0 0 0 .95 0 0 0 0 .82 0 0 0 .82 0" result="aura"/>
+    <feMerge><feMergeNode in="aura"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="markGlow" x="-80%" y="-80%" width="260%" height="260%" color-interpolation-filters="sRGB">
+    <feGaussianBlur stdDeviation="8" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+
+<!-- Ambient light and orbital trajectories -->
+<ellipse cx="450" cy="310" rx="415" ry="285" fill="url(#ambient)"/>
+<circle cx="450" cy="310" r="290" stroke="#62d9cf" stroke-opacity=".20" stroke-width="1.5" stroke-dasharray="3 8"/>
+<ellipse cx="450" cy="310" rx="322" ry="150" transform="rotate(-25 450 310)" stroke="#58d9cd" stroke-opacity=".18" stroke-width="1.3"/>
+<ellipse cx="450" cy="310" rx="314" ry="154" transform="rotate(-25 450 310)" stroke="url(#orbitTeal)" stroke-width="2.7" filter="url(#lineGlow)"/>
+<ellipse cx="450" cy="310" rx="292" ry="112" transform="rotate(-8 450 310)" stroke="url(#orbitBlue)" stroke-width="2.2"/>
+<ellipse cx="450" cy="310" rx="305" ry="188" transform="rotate(29 450 310)" stroke="#69cbd1" stroke-opacity=".54" stroke-width="1.8"/>
+<ellipse cx="450" cy="310" rx="170" ry="65" transform="rotate(-21 450 310)" stroke="#4de2d2" stroke-opacity=".20" stroke-width="1.7"/>
+
+<!-- Central aura and identity placeholder -->
+<circle cx="450" cy="310" r="156" fill="url(#ambient)"/>
+<circle cx="450" cy="310" r="96" stroke="#60e9d8" stroke-opacity=".24" stroke-width="15" filter="url(#coreGlow)"/>
+<circle cx="450" cy="310" r="91" fill="url(#coreFill)" stroke="#a0fff0" stroke-width="2.4" filter="url(#lineGlow)"/>
+<circle cx="450" cy="310" r="72" stroke="#63daca" stroke-opacity=".42" stroke-width="1.4"/>
+<g filter="url(#markGlow)" transform="translate(-6.2 5) translate(450 310) scale(.62) translate(-450 -310)">
+  <path d="M402 335 415 305Q416 302 420 302H429Q433 302 431 306L418 336Q417 339 413 339H405Q400 339 402 335Z" fill="url(#markFill)" opacity=".86"/>
+  <path d="M438 335 458 286Q459 283 463 283H472Q476 283 474 287L454 336Q453 339 449 339H441Q436 339 438 335Z" fill="url(#markFill)" opacity=".94"/>
+  <path d="M474 335 500 270Q501 267 505 267H514Q518 267 516 271L490 336Q489 339 485 339H477Q472 339 474 335Z" fill="url(#markFill)"/>
+</g>
+
+<!-- Four deliberate orbital junctions, aligned to the card corners -->
+<g filter="url(#nodeGlow)">
+  <circle cx="313.5" cy="209.5" r="6.5" fill="#b5fff3"/>
+  <circle cx="605.2" cy="117.5" r="6.5" fill="#b5fff3"/>
+  <circle cx="251.3" cy="255.5" r="6.5" fill="#b5fff3"/>
+  <circle cx="586.5" cy="410.5" r="6.5" fill="#b5fff3"/>
+</g>
+
+<!-- Operations and leadership -->
+<g filter="url(#cardShadow)">
+  <rect x="105" y="100" width="230" height="78" rx="18" fill="url(#cardFill)" stroke="url(#cardStroke)" stroke-width="1.5"/>
+  <rect x="106" y="101" width="228" height="76" rx="17" stroke="#c0fff4" stroke-opacity=".10"/>
+  <path d="M126 101H314" stroke="#a5fff0" stroke-opacity=".22" stroke-width="1.1"/>
+  <rect x="122" y="116" width="46" height="46" rx="12" fill="url(#iconFill)" stroke="#66dfcf" stroke-opacity=".14"/>
+  <g transform="translate(127 120)" stroke="#80f2df" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <circle cx="14" cy="7" r="3.6"/><circle cx="4.5" cy="11" r="2.8"/><circle cx="23.5" cy="11" r="2.8"/>
+    <path d="M6.5 31V28.5a7.5 7.5 0 0 1 15 0V31M0 29v-2a4.8 4.8 0 0 1 6-4.6M28 29v-2a4.8 4.8 0 0 0-6-4.6"/>
+  </g>
+  <text x="183" y="131" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="15" font-weight="700">Operations &amp;</text>
+  <text x="183" y="150" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="15" font-weight="700">Leadership</text>
+  <text x="183" y="169" fill="#a9c1cb" font-family="Arial,sans-serif" font-size="10.5">People · Teams · Delivery</text>
+</g>
+
+<!-- Customer experience -->
+<g filter="url(#cardShadow)">
+  <rect x="615" y="124" width="220" height="78" rx="18" fill="url(#cardFill)" stroke="url(#cardStroke)" stroke-width="1.5"/>
+  <rect x="616" y="125" width="218" height="76" rx="17" stroke="#c0fff4" stroke-opacity=".10"/>
+  <path d="M636 125H815" stroke="#a5fff0" stroke-opacity=".22" stroke-width="1.1"/>
+  <rect x="632" y="140" width="46" height="46" rx="12" fill="url(#iconFill)" stroke="#66dfcf" stroke-opacity=".14"/>
+  <g transform="translate(643.5 147) scale(.72)" stroke="#80f2df" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M4 23V15A11 11 0 0 1 26 15V23"/>
+    <rect x="1" y="20" width="6" height="10" rx="2.5"/><rect x="23" y="20" width="6" height="10" rx="2.5"/>
+    <path d="M26 29C25 35 20 37 15 37H13"/>
+    <circle cx="12" cy="37" r="1.8" fill="#80f2df" stroke="none"/>
+  </g>
+  <text x="692" y="155" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="15" font-weight="700">Customer</text>
+  <text x="692" y="174" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="15" font-weight="700">Experience</text>
+  <text x="692" y="191" fill="#a9c1cb" font-family="Arial,sans-serif" font-size="9.8">NPS · CSAT · Service Quality</text>
+</g>
+
+<!-- Data and performance -->
+<g filter="url(#cardShadow)">
+  <rect x="78" y="342" width="225" height="82" rx="18" fill="url(#cardFill)" stroke="url(#cardStroke)" stroke-width="1.5"/>
+  <rect x="79" y="343" width="223" height="80" rx="17" stroke="#c0fff4" stroke-opacity=".10"/>
+  <path d="M99 343H282" stroke="#a5fff0" stroke-opacity=".22" stroke-width="1.1"/>
+  <rect x="95" y="360" width="46" height="46" rx="12" fill="url(#iconFill)" stroke="#66dfcf" stroke-opacity=".14"/>
+  <g transform="translate(102 367)" fill="#80f2df">
+    <rect x="0" y="18" width="7" height="14" rx="1.8"/><rect x="12" y="10" width="7" height="22" rx="1.8"/><rect x="24" y="0" width="7" height="32" rx="1.8"/>
+  </g>
+  <text x="156" y="375" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="15" font-weight="700">Data &amp;</text>
+  <text x="156" y="394" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="15" font-weight="700">Performance</text>
+  <text x="156" y="414" fill="#a9c1cb" font-family="Arial,sans-serif" font-size="9.8">KPI · Analytics · Improvement</text>
+</g>
+
+<!-- Technology and innovation -->
+<g filter="url(#cardShadow)">
+  <rect x="596" y="358" width="235" height="82" rx="18" fill="url(#cardFill)" stroke="url(#cardStroke)" stroke-width="1.5"/>
+  <rect x="597" y="359" width="233" height="80" rx="17" stroke="#c0fff4" stroke-opacity=".10"/>
+  <path d="M617 359H810" stroke="#a5fff0" stroke-opacity=".22" stroke-width="1.1"/>
+  <rect x="613" y="376" width="46" height="46" rx="12" fill="url(#iconFill)" stroke="#66dfcf" stroke-opacity=".14"/>
+  <g transform="translate(623.5 386) scale(.72)" stroke="#80f2df" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <path d="m12 0 22 12-12 7-12-7 12-7zM0 17l12 7 12-7M0 23l12 7 12-7"/>
+  </g>
+  <text x="674" y="391" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="15" font-weight="700">Technology &amp;</text>
+  <text x="674" y="410" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="15" font-weight="700">Innovation</text>
+  <text x="674" y="429" fill="#a9c1cb" font-family="Arial,sans-serif" font-size="9.6">AI · Automation · Digital Products</text>
+</g>
+</svg>

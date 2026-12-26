@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" fill="none" role="img" aria-labelledby="title">
+<title id="title">FocusFlow app mark</title>
+<defs><linearGradient id="arc" x1="30" y1="10" x2="150" y2="140"><stop stop-color="#35e4cf"/><stop offset=".62" stop-color="#35b8c5"/><stop offset="1" stop-color="#4f9bdc"/></linearGradient></defs>
+<path d="M75 10C39 10 13 38 13 74c0 36 25 64 61 64 27 0 50-16 58-41" stroke="url(#arc)" stroke-width="14" stroke-linecap="round"/>
+<path d="M96 9h70a12 12 0 0 1 12 12v80a12 12 0 0 1-12 12h-52" stroke="#e5f6f5" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M111 9v20M144 9v20" stroke="#e5f6f5" stroke-width="12" stroke-linecap="round"/>
+<path d="m39 80 22 22 43-51" stroke="url(#arc)" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#4dd8cb"><rect x="121" y="46" width="13" height="13" rx="3"/><rect x="145" y="46" width="13" height="13" rx="3"/><rect x="121" y="70" width="13" height="13" rx="3"/><rect x="145" y="70" width="13" height="13" rx="3"/></g>
+</svg>

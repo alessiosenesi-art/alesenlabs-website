@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#07131f">
-  <meta name="description" content="Alessio Senesi — operations leadership, applied AI, automation and independent digital products.">
-  <title>AlesenLabs — Experience meets what's next</title>
+  <meta name="theme-color" content="#111418">
+  <meta name="description" content="Alessio Senesi — Operations and Customer Experience leader with 17+ years of international experience in service delivery, performance management, data analysis and process improvement.">
+  <title>Alessio Senesi — Operations & Customer Experience Leader</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -15,52 +15,217 @@
 <body>
   <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
   <header class="header">
-    <a class="brand" href="#" aria-label="AlesenLabs home"><span class="brand-icon">A<span>↗</span></span><span>alesen<span class="brand-light">labs</span></span></a>
+    <a class="brand" href="#" aria-label="Current site area home">
+      <span class="brand-view brand-profile" data-brand-view="profile"><span class="brand-first">Alessio</span><span class="brand-light">Senesi</span></span>
+      <span class="brand-view brand-products" data-brand-view="products" hidden><img src="/assets/products/alesenlabs-chip-mark.webp" alt=""><span>AleSen<span class="brand-light">Labs</span></span></span>
+    </a>
     <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <nav class="nav"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#projects">Projects</a><a class="nav-cta" href="#contact">Let's talk <span>↗</span></a></nav>
-  </header>
-  <main>
-    <section class="hero wrap">
-      <div class="hero-copy reveal">
-        <div class="eyebrow"><span class="status-dot"></span> INDEPENDENT DIGITAL STUDIO</div>
-        <h1>Experience meets<br><span class="gradient">what’s next.</span></h1>
-        <p class="intro">I’m Alessio — an operations leader, curious builder and technology enthusiast. I bring together real-world business experience, applied AI and product thinking to turn ideas into useful digital experiences.</p>
-        <div class="actions"><a class="btn primary" href="#projects">Explore my projects <span>↗</span></a><a class="quiet-link" href="#about">Get to know me <span>↓</span></a></div>
-        <div class="hero-tags"><span>OPERATIONS</span><i></i><span>AI & AUTOMATION</span><i></i><span>PRODUCT BUILDING</span></div>
+    <nav class="nav" id="site-nav">
+      <div class="nav-group" data-nav-view="profile">
+        <a href="#about">Profile</a><a href="#expertise">Expertise</a><a href="#education">Education</a>
+        <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
       </div>
-      <div class="hero-art reveal" aria-label="Abstract AlesenLabs visual">
-        <div class="orbit orbit-1"></div><div class="orbit orbit-2"></div><div class="orbit orbit-3"></div>
-        <div class="art-core"><div class="core-glow"></div><strong>A</strong><small>IDEAS<br>IN MOTION</small></div>
-        <div class="float float-top"><span class="float-icon">✳</span><span><b>Applied AI</b><small>Purpose before hype</small></span></div>
-        <div class="float float-bottom"><span class="float-icon">⌘</span><span><b>Digital products</b><small>Built around real needs</small></span></div>
-        <div class="art-caption">HUMAN-CENTRED TECHNOLOGY</div>
+      <div class="nav-group" data-nav-view="products" hidden>
+        <a href="#products">Products</a><a href="#studio">The Studio</a><a href="#approach">Approach</a><a href="#contact">Contact</a>
+        <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+  <div class="mode-switch wrap" role="tablist" aria-label="Choose a site area">
+      <button class="mode-tab is-active" id="tab-profile" type="button" role="tab" aria-selected="true" aria-controls="profile-view" data-view="profile">
+        <span class="mode-tab-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="9" r="5.3"/><path d="M5.5 27c.5-5.3 4.2-8.3 10.5-8.3s10 3 10.5 8.3"/></svg></span>
+        <span class="mode-tab-copy"><strong>Professional Profile</strong><small>Operations · CX · Leadership</small></span>
+      </button>
+      <button class="mode-tab" id="tab-products" type="button" role="tab" aria-selected="false" aria-controls="products-view" data-view="products">
+        <span class="mode-tab-icon mode-tab-asl" aria-hidden="true"><img src="/assets/products/alesenlabs-chip-mark.webp" alt=""></span>
+        <span class="mode-tab-copy"><strong>Digital Products</strong><small>Products · Technology · Innovation</small></span>
+      </button>
+    </div>
+    <main>
+      <div class="view-panel is-active" id="profile-view" role="tabpanel" aria-labelledby="tab-profile">
+        <section class="hero wrap">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> OPERATIONS & CUSTOMER EXPERIENCE LEADER</div>
+        <h1>Experience meets<br><span class="gradient">what’s next.</span></h1>
+        <p class="intro">An operations and customer experience leader with 17+ years of international experience across service delivery, multi-market operations and business performance. My work combines people leadership, data analysis, performance management and continuous improvement — with technology, AI and automation as practical extensions of that experience.</p>
+        <div class="actions"><a class="btn primary" href="#about">Explore my experience <span>↓</span></a><a class="quiet-link" href="#" data-open-products>View selected projects <span>↗</span></a></div>
+        <div class="hero-tags"><span>OPERATIONS LEADERSHIP</span><i></i><span>DATA & PERFORMANCE</span><i></i><span>PROCESS IMPROVEMENT</span></div>
+      </div>
+      <div class="hero-art reveal" aria-label="Four professional capability areas">
+        <div class="capabilities-visual">
+          <img class="capabilities-artwork" src="/assets/profile-capabilities-floating.svg" alt="Executive dashboard showing Operations and Leadership, Customer Experience, Data and Performance, and Technology and Innovation">
+        </div>
       </div>
     </section>
     <div class="ticker"><div class="ticker-track"><span>OPERATIONS EXCELLENCE</span><b>✳</b><span>CUSTOMER EXPERIENCE</span><b>✳</b><span>ARTIFICIAL INTELLIGENCE</span><b>✳</b><span>PRODUCT DEVELOPMENT</span><b>✳</b><span>AUTOMATION</span><b>✳</b><span>OPERATIONS EXCELLENCE</span><b>✳</b><span>CUSTOMER EXPERIENCE</span><b>✳</b><span>ARTIFICIAL INTELLIGENCE</span><b>✳</b><span>PRODUCT DEVELOPMENT</span><b>✳</b><span>AUTOMATION</span><b>✳</b></div></div>
-    <section class="section wrap" id="about">
-      <div class="kicker">01 / THE PERSON BEHIND THE LAB</div>
-      <div class="about-grid"><h2>Grounded in<br><span class="muted">experience.</span><br>Driven by curiosity.</h2><div class="about-copy"><p class="lead">My professional background is rooted in leading people, customer experience and operations across international environments.</p><p>Over more than 15 years, I’ve worked with teams and global brands across different industries. That experience taught me to understand the problem, challenge assumptions and focus on outcomes before choosing the tools.</p><p>Today, I apply the same mindset to AI, automation and software: exploring how technology can simplify work and solve practical problems.</p><a class="inline-link" href="mailto:support@alesenlabs.com">Start a conversation <span>↗</span></a></div></div>
-      <div class="metrics"><div><strong>15<span>+</span></strong><small>YEARS OF EXPERIENCE</small></div><div><strong>EMEA</strong><small>INTERNATIONAL OPERATIONS</small></div><div><strong>AI<span>+</span></strong><small>APPLIED EXPLORATION</small></div><div><strong>BUILD</strong><small>IDEAS INTO PRODUCTS</small></div></div>
-    </section>
-    <section class="section expertise" id="expertise"><div class="wrap">
-      <div class="kicker">02 / EXPERIENCE MEETS POSSIBILITY</div><div class="section-head"><h2>Different disciplines.<br><span class="muted">One practical mindset.</span></h2><p>Understand the challenge. Find the opportunity. Build something that makes a difference.</p></div>
-      <div class="expertise-grid">
-        <article class="expertise-card"><span class="card-no">01</span><div class="symbol">↗</div><h3>Operations & CX</h3><p>Leadership, service delivery, performance management and customer experience across complex, multi-market environments.</p><small>PEOPLE · PROCESS · PERFORMANCE</small></article>
-        <article class="expertise-card highlighted"><span class="card-no">02</span><div class="symbol">✳</div><h3>AI & Automation</h3><p>Exploring practical uses of AI to reduce friction, improve workflows and make everyday work more effective.</p><small>EXPLORE · INTEGRATE · IMPROVE</small></article>
-        <article class="expertise-card"><span class="card-no">03</span><div class="symbol">⌘</div><h3>Product Building</h3><p>Turning ideas into digital applications, from identifying user needs to shaping features and experiences.</p><small>IDEATE · DESIGN · DEVELOP</small></article>
+        <section class="section wrap" id="about">
+          <div class="kicker">01 / PROFESSIONAL PROFILE</div>
+          <div class="about-grid">
+            <h2>Leading people.<br><span class="muted">Improving performance.</span></h2>
+            <div class="about-copy">
+              <p class="lead">For more than 17 years, my work has centred on leading operations, developing people and improving customer experience across international markets.</p>
+              <p>I’ve supported global brands across software and technology, telecommunications, aviation, gaming and logistics, in both B2B and B2C environments. I’ve coordinated a department bringing together Quality, Training and Workforce Management, working closely with operational teams and a broad network of internal and external stakeholders to strengthen service quality, productivity and business results.</p>
+              <p>Data has always been central to that work. I analyse operational performance, build dashboards and turn complex data into clear insights, practical actions and improvement opportunities — helping teams understand what is happening, why it is happening and where to focus next.</p>
+              <p>My approach is practical: understand the people and the process, identify what really matters, and align teams around measurable priorities and meaningful change.</p>
+              <a class="inline-link" href="mailto:support@alesenlabs.com">Start a conversation <span>↗</span></a>
+            </div>
+          </div>
+          <div class="metrics" aria-label="Professional profile highlights">
+            <div><strong>17<span>+</span></strong><small>YEARS IN OPERATIONS &amp; CX</small></div>
+            <div><strong class="metric-words">PEOPLE FIRST</strong><small>PROCESS · PERFORMANCE · IMPROVEMENT</small></div>
+            <div><strong>EMEA</strong><small>INTERNATIONAL EXPERIENCE</small></div>
+            <div><strong>AI<span>+</span></strong><small>APPLIED PRODUCT BUILDING</small></div>
+          </div>
+        </section>
+
+        <section class="section expertise expertise-compact" id="expertise"><div class="wrap">
+          <div class="kicker">02 / CORE EXPERTISE</div>
+          <div class="section-head"><h2>Different disciplines.<br><span class="muted">One practical mindset.</span></h2><p>Understand the challenge. Find the opportunity. Build something that makes a difference.</p></div>
+          <div class="expertise-tiles">
+            <a class="expertise-tile" href="/expertise/operations-leadership.html">
+              <span class="tile-icon" aria-hidden="true">◎</span>
+              <span class="tile-copy"><small>01 / OPERATIONS</small><strong>Operations &amp; Leadership</strong><em>Service delivery, people leadership and workforce planning.</em></span>
+              <span class="tile-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="expertise-tile" href="/expertise/customer-experience-quality.html">
+              <span class="tile-icon" aria-hidden="true">◉</span>
+              <span class="tile-copy"><small>02 / CUSTOMER</small><strong>Customer Experience &amp; Quality</strong><em>NPS, CSAT, KSAT, quality and service improvement.</em></span>
+              <span class="tile-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="expertise-tile" href="/expertise/data-bi-performance.html">
+              <span class="tile-icon" aria-hidden="true">▥</span>
+              <span class="tile-copy"><small>03 / ANALYTICS</small><strong>Data, BI &amp; Performance</strong><em>Dashboards, reporting, KPI analysis and insights.</em></span>
+              <span class="tile-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="expertise-tile" href="/expertise/process-business-improvement.html">
+              <span class="tile-icon" aria-hidden="true">⌁</span>
+              <span class="tile-copy"><small>04 / IMPROVEMENT</small><strong>Process &amp; Business Improvement</strong><em>Lean Six Sigma, DMAIC, efficiency and transformation.</em></span>
+              <span class="tile-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="expertise-tile" href="/expertise/technology-ai-products.html">
+              <span class="tile-icon" aria-hidden="true">◇</span>
+              <span class="tile-copy"><small>05 / INNOVATION</small><strong>Technology, AI &amp; Digital Products</strong><em>Applied AI, automation and product development.</em></span>
+              <span class="tile-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <div class="expertise-actions"><a class="btn primary" href="/expertise/operations-leadership.html">Explore my expertise <span>↗</span></a><a class="quiet-link" href="#" data-open-products>View my digital products <span>↗</span></a></div>
+        </div></section>
+
+        <section class="section wrap education" id="education">
+          <div class="kicker">03 / EDUCATION &amp; CONTINUOUS LEARNING</div>
+          <div class="section-head"><h2>Built on learning.<br><span class="muted">Applied in practice.</span></h2><p>Formal education and professional development supporting a practical, analytical approach to leadership and change.</p></div>
+          <div class="education-grid">
+            <article class="education-card">
+              <span class="education-label">POSTGRADUATE</span><h3>Master of Business Administration</h3><p>Global and International Management</p><small>Swiss School of Business and Management · 2021–2023</small>
+            </article>
+            <article class="education-card">
+              <span class="education-label">UNDERGRADUATE</span><h3>Bachelor’s Degree</h3><p>Political Science – International Relations</p><small>Sapienza Università di Roma</small>
+            </article>
+            <article class="education-card education-wide">
+              <span class="education-label">CERTIFICATIONS &amp; SPECIALIST TRAINING</span>
+              <div class="credential-list"><span>Lean Six Sigma Yellow Belt</span><span>Agile Project Management</span><span>Agile with Atlassian Jira</span><span>Excel Power Query &amp; M Language</span><span>Technical Support Fundamentals – Google IT Support</span></div>
+            </article>
+          </div>
+        </section>
       </div>
-    </div></section>
-    <section class="section wrap projects" id="projects">
-      <div class="kicker">03 / SELECTED WORK</div><div class="section-head"><h2>Ideas taking<br><span class="muted">digital shape.</span></h2><p>A growing portfolio of independent applications and experiments, built from curiosity and practical problem-solving.</p></div>
-      <div class="project-list">
-        <a class="project" href="https://pocketly.alesenlabs.com"><span class="project-no">01</span><div class="project-content"><small>INDEPENDENT APPLICATION</small><h3>Pocketly</h3><p>A digital product in the AlesenLabs portfolio. Discover the project and its evolving capabilities.</p><span class="project-domain">pocketly.alesenlabs.com</span></div><span class="project-arrow">↗</span></a>
-        <a class="project" href="https://focusflow.alesenlabs.com"><span class="project-no">02</span><div class="project-content"><small>PRODUCTIVITY APPLICATION</small><h3>FocusFlow</h3><p>A connected productivity workspace bringing tasks, calendar, notes and planning into one experience.</p><span class="project-domain">focusflow.alesenlabs.com</span></div><span class="project-arrow">↗</span></a>
-        <div class="project coming"><span class="project-no">03</span><div class="project-content"><small>RESEARCH & EXPERIMENTS</small><h3>What’s next?</h3><p>New ideas at the intersection of AI, automation and useful software.</p></div><span class="project-arrow">✳</span></div>
+
+      <div class="view-panel products-panel" id="products-view" role="tabpanel" aria-labelledby="tab-products" hidden>
+        <section class="products-hero wrap">
+          <div class="products-hero-copy">
+            <div class="eyebrow"><span class="status-dot"></span> INDEPENDENT DIGITAL PRODUCTS</div>
+            <h1>From real needs<br><span class="gradient">to useful products.</span></h1>
+            <p class="intro">I explore, design and build digital tools around practical needs — bringing together product thinking, technology, AI and automation with a focus on usefulness and clear user experiences.</p>
+            <div class="actions"><a class="btn primary" href="#products">Explore the products <span>↓</span></a><a class="quiet-link" href="#approach">My approach <span>↘</span></a></div>
+          </div>
+          <div class="product-visual" aria-hidden="true">
+            <div class="product-visual-orbit orbit-back"></div>
+            <div class="product-visual-orbit orbit-front"></div>
+            <div class="device-laptop">
+              <div class="laptop-screen-shell">
+                <div class="laptop-screen">
+                  <div class="laptop-topbar">
+                    <div class="laptop-brand"><img src="/assets/products/alesenlabs-chip-mark.webp" alt=""><span>AleSenLabs <small>PRODUCT STUDIO</small></span></div>
+                    <div class="laptop-search"></div>
+                    <div class="laptop-top-actions"><i></i><i></i></div>
+                  </div>
+                  <div class="laptop-workspace">
+                    <div class="laptop-rail"><i>⌂</i><i>▦</i><i>▤</i><i>⚙</i></div>
+                    <div class="laptop-app-area">
+                      <div class="laptop-section-heading"><span>PRODUCT ECOSYSTEM</span><small>Two applications by AleSenLabs</small></div>
+                      <div class="laptop-apps">
+                        <div class="laptop-app app-focusflow"><img src="/assets/products/focusflow-mark.svg" alt=""><strong>FocusFlow</strong><small>Productivity</small></div>
+                        <div class="laptop-app app-pocketly"><img src="/assets/products/pocketly-mark.webp" alt=""><strong>Pocketly</strong><small>Personal finance</small></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="laptop-base"><span></span></div>
+            </div>
+            <div class="device-phone">
+              <div class="phone-screen">
+                <div class="phone-notch"></div>
+                <div class="phone-brand">
+                  <img src="/assets/products/alesenlabs-chip-mark.webp" alt="">
+                  <span><strong>AleSenLabs</strong><small>PRODUCT STUDIO</small></span>
+                </div>
+                <div class="phone-label">PRODUCT ECOSYSTEM</div>
+                <div class="phone-app"><img src="/assets/products/focusflow-mark.svg" alt=""><span>FocusFlow</span></div>
+                <div class="phone-app"><img src="/assets/products/pocketly-mark.webp" alt=""><span>Pocketly</span></div>
+                <div class="phone-home"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section wrap product-section" id="products">
+          <div class="kicker">01 / SELECTED PRODUCTS</div>
+          <div class="section-head"><h2>Ideas taking<br><span class="muted">digital shape.</span></h2><p>Independent applications built around everyday needs, with a focus on practical features and connected experiences.</p></div>
+          <div class="product-cards product-cards-three">
+            <article class="product-card product-card-focusflow">
+              <div class="product-card-head">
+                <img class="product-card-wordmark" src="/assets/products/focusflow-wordmark.svg" alt="FocusFlow">
+                <span class="product-number">01</span>
+              </div>
+              <span class="product-type">PRODUCTIVITY WORKSPACE</span>
+              <p>A connected workspace for tasks, calendar, notes and planning, integrated with Google services.</p>
+              <div class="product-tags"><span>Tasks</span><span>Calendar</span><span>Notes</span><span>Google integration</span></div>
+              <a class="inline-link" href="https://focusflow.alesenlabs.com">Explore FocusFlow <span>↗</span></a>
+            </article>
+            <article class="product-card product-card-pocketly">
+              <div class="product-card-head">
+                <img class="product-card-mark pocketly-product-mark" src="/assets/products/pocketly-mark.webp" alt="">
+                <div><span class="product-type">PERSONAL FINANCE</span><h3>Pocketly</h3></div>
+                <span class="product-number">02</span>
+              </div>
+              <p>Take control of your money without linking your bank account: budgets, shared expenses, net worth and bill reminders.</p>
+              <div class="product-tags"><span>Budgets</span><span>Expense splitting</span><span>Net worth</span><span>Bill reminders</span></div>
+              <a class="inline-link" href="https://pocketly.alesenlabs.com">Explore Pocketly <span>↗</span></a>
+            </article>
+          </div>
+        </section>
+        <section class="studio-section wrap" id="studio">
+          <div class="studio-mark-wrap"><img src="/assets/products/alesenlabs-chip-mark.webp" alt="AleSenLabs chip logo"></div>
+          <div class="studio-copy">
+            <div class="kicker">THE STUDIO BEHIND THE PRODUCTS</div>
+            <h2>AleSenLabs</h2>
+            <p>AleSenLabs is the independent studio where I explore, design and develop digital products — bringing together practical product thinking, applied AI and automation around real needs.</p>
+            <div class="product-tags studio-tags"><span>Applied AI</span><span>Automation</span><span>Product design</span><span>Digital experiments</span></div>
+            <a class="inline-link" href="#approach">Discover the studio approach <span>↗</span></a>
+          </div>
+        </section>
+        <section class="section product-approach" id="approach"><div class="wrap">
+          <div class="kicker">02 / THE APPROACH</div>
+          <div class="section-head"><h2>Purpose before<br><span class="muted">technology.</span></h2><p>A practical product mindset shaped by operational experience: solve a real problem, make the experience clear, and use technology where it adds value.</p></div>
+          <div class="approach-grid">
+            <article><span>01</span><h3>Understand the need</h3><p>Start from real user needs and everyday friction, not technology for its own sake.</p></article>
+            <article><span>02</span><h3>Design for clarity</h3><p>Keep workflows understandable, connected and centred on the people using them.</p></article>
+            <article><span>03</span><h3>Build with purpose</h3><p>Apply software, AI and automation where they can make a practical difference.</p></article>
+          </div>
+        </div></section>
       </div>
-      <p class="fine-print">Product pages and descriptions will evolve as each application’s positioning is finalised.</p>
-    </section>
-    <section class="contact" id="contact"><div class="wrap contact-wrap"><div class="kicker">04 / START A CONVERSATION</div><div class="contact-body"><h2>Have a challenge<br>or an idea? <span class="gradient">Let’s talk.</span></h2><p>Interested in operations, AI, automation or building useful digital products? I’d be glad to hear from you.</p><a class="btn primary" href="mailto:support@alesenlabs.com">Contact AlesenLabs <span>↗</span></a></div><div class="contact-decoration"></div></div></section>
-  </main>
-  <footer class="footer wrap"><a class="brand" href="#"><span class="brand-icon">A<span>↗</span></span><span>alesen<span class="brand-light">labs</span></span></a><span>Independent thinking. Practical technology.</span><span>© <span id="year"></span> AlesenLabs</span></footer>
+
+      <section class="contact" id="contact"><div class="wrap contact-wrap"><div class="kicker">LET’S CONNECT</div><div class="contact-body"><h2>Have a challenge<br>or an idea? <span class="gradient">Let’s talk.</span></h2><p>Interested in operations, customer experience, AI or building useful digital products? I’d be glad to hear from you.</p><a class="btn primary" href="mailto:support@alesenlabs.com">Contact Alessio <span>↗</span></a></div><div class="contact-decoration"></div></div></section>
+    </main>
+  <footer class="footer wrap"><a class="brand" href="#"><span>Alessio <span class="brand-light">Senesi</span></span></a><span>Independent thinking. Practical technology.</span><span>© <span id="year"></span> AlesenLabs</span></footer>
 </body>
 </html>
