@@ -150,3 +150,11 @@ html,body{max-width:100%;overflow-x:hidden}
 
 .orbit-icon svg{width:72%;height:72%;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;display:block}
 .orbit-card-three .orbit-icon svg{fill:currentColor;stroke:none}
+
+/* Reference artwork is a single composed image to preserve its exact depth, lighting and card geometry */
+.hero-art{width:100%;max-width:760px;min-width:0;height:auto;justify-self:end;margin:0;overflow:visible}
+.orbit-system{position:relative;width:100%;height:auto;max-width:none;aspect-ratio:890/620;margin:0;overflow:visible}
+.orbit-artwork{display:block;width:100%;height:auto;aspect-ratio:890/620;object-fit:contain;filter:drop-shadow(0 22px 42px rgba(0,0,0,.2))}
+@media(min-width:851px){.hero-art{max-width:760px}.orbit-system{aspect-ratio:890/620}}
+@media(max-width:850px){.hero-art{width:100%;max-width:720px;margin:28px auto 0}.orbit-system{width:100%;aspect-ratio:890/620}}
+@media(max-width:600px){.hero-art{width:100%;max-width:100%;margin-top:24px}.orbit-system{aspect-ratio:890/620}}
