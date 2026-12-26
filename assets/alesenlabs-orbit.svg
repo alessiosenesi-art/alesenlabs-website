@@ -83,80 +83,80 @@
 
 <!-- Central aura and identity placeholder -->
 <circle cx="450" cy="310" r="156" fill="url(#ambient)"/>
-<circle cx="450" cy="310" r="120" stroke="#60e9d8" stroke-opacity=".18" stroke-width="20" filter="url(#coreGlow)"/>
-<circle cx="450" cy="310" r="116" fill="url(#coreFill)" stroke="#a0fff0" stroke-width="2.6" filter="url(#lineGlow)"/>
-<circle cx="450" cy="310" r="94" stroke="#63daca" stroke-opacity=".42" stroke-width="1.5"/>
+<circle cx="450" cy="310" r="96" stroke="#60e9d8" stroke-opacity=".24" stroke-width="15" filter="url(#coreGlow)"/>
+<circle cx="450" cy="310" r="91" fill="url(#coreFill)" stroke="#a0fff0" stroke-width="2.4" filter="url(#lineGlow)"/>
+<circle cx="450" cy="310" r="72" stroke="#63daca" stroke-opacity=".42" stroke-width="1.4"/>
 <g filter="url(#markGlow)">
-  <path d="M398 347 417 300Q419 295 424 295H447Q452 295 449 301L429 350Q427 355 422 355H401Q395 355 398 347Z" fill="url(#markFill)" opacity=".82"/>
-  <path d="M427 350 456 281Q458 275 464 275H486Q492 275 489 281L460 351Q458 356 452 356H433Q424 356 427 350Z" fill="url(#markFill)" opacity=".92"/>
-  <path d="M465 350 504 261Q506 255 512 255H535Q541 255 538 261L499 351Q497 357 491 357H471Q462 357 465 350Z" fill="url(#markFill)"/>
+  <path d="M386 333 399 306Q401 302 405 302H423Q428 302 425 307L412 334Q410 338 406 338H391Q384 338 386 333Z" fill="url(#markFill)" opacity=".86"/>
+  <path d="M425 333 444 290Q446 285 451 285H469Q474 285 471 290L452 334Q450 339 445 339H431Q422 339 425 333Z" fill="url(#markFill)" opacity=".94"/>
+  <path d="M464 333 491 270Q493 265 498 265H516Q521 265 518 270L491 334Q489 339 484 339H470Q461 339 464 333Z" fill="url(#markFill)"/>
 </g>
 
-<!-- Glowing orbital nodes -->
+<!-- Four deliberate orbital junctions, aligned to the card corners -->
 <g filter="url(#nodeGlow)">
-  <circle cx="314" cy="177" r="8" fill="#a2fff0"/>
-  <circle cx="668" cy="205" r="8" fill="#a2fff0"/>
-  <circle cx="235" cy="415" r="8" fill="#a2fff0"/>
-  <circle cx="580" cy="444" r="8" fill="#a2fff0"/>
+  <circle cx="345" cy="178" r="6.5" fill="#a9fff1"/>
+  <circle cx="608" cy="211" r="6.5" fill="#a9fff1"/>
+  <circle cx="315" cy="340" r="6.5" fill="#a9fff1"/>
+  <circle cx="580" cy="356" r="6.5" fill="#a9fff1"/>
 </g>
 
-<!-- Operations and leadership glass card -->
+<!-- Operations and leadership -->
 <g filter="url(#cardShadow)">
-  <rect x="60" y="106" width="292" height="103" rx="23" fill="url(#cardFill)" stroke="url(#cardStroke)" stroke-width="1.5"/>
-  <rect x="61" y="107" width="290" height="101" rx="22" stroke="#c0fff4" stroke-opacity=".10"/>
-  <path d="M84 108H328" stroke="#a5fff0" stroke-opacity=".22" stroke-width="1.2"/>
-  <rect x="82" y="130" width="65" height="63" rx="15" fill="url(#iconFill)" stroke="#66dfcf" stroke-opacity=".12"/>
-  <g transform="translate(96 142)" stroke="#67ead5" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
-    <circle cx="18" cy="8" r="5"/><circle cx="5" cy="15" r="4"/><circle cx="31" cy="15" r="4"/>
-    <path d="M8 39V36C8 28 13 24 18 24S28 28 28 36V39M0 37V34C0 29 3 26 8 26M36 37V34C36 29 33 26 28 26"/>
+  <rect x="105" y="100" width="230" height="78" rx="18" fill="url(#cardFill)" stroke="url(#cardStroke)" stroke-width="1.5"/>
+  <rect x="106" y="101" width="228" height="76" rx="17" stroke="#c0fff4" stroke-opacity=".10"/>
+  <path d="M126 101H314" stroke="#a5fff0" stroke-opacity=".22" stroke-width="1.1"/>
+  <rect x="122" y="116" width="46" height="46" rx="12" fill="url(#iconFill)" stroke="#66dfcf" stroke-opacity=".14"/>
+  <g transform="translate(131 122)" stroke="#80f2df" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <circle cx="14" cy="7" r="3.6"/><circle cx="4.5" cy="11" r="2.8"/><circle cx="23.5" cy="11" r="2.8"/>
+    <path d="M6.5 31V28.5a7.5 7.5 0 0 1 15 0V31M0 29v-2a4.8 4.8 0 0 1 6-4.6M28 29v-2a4.8 4.8 0 0 0-6-4.6"/>
   </g>
-  <text x="169" y="145" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="18" font-weight="700">Operations &amp;</text>
-  <text x="169" y="169" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="18" font-weight="700">Leadership</text>
-  <text x="169" y="190" fill="#a9c1cb" font-family="Arial,sans-serif" font-size="13">People · Teams · Delivery</text>
+  <text x="183" y="131" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="15" font-weight="700">Operations &amp;</text>
+  <text x="183" y="150" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="15" font-weight="700">Leadership</text>
+  <text x="183" y="169" fill="#a9c1cb" font-family="Arial,sans-serif" font-size="10.5">People · Teams · Delivery</text>
 </g>
 
-<!-- Customer experience glass card -->
+<!-- Customer experience -->
 <g filter="url(#cardShadow)">
-  <rect x="614" y="132" width="266" height="100" rx="22" fill="url(#cardFill)" stroke="url(#cardStroke)" stroke-width="1.5"/>
-  <rect x="615" y="133" width="264" height="98" rx="21" stroke="#c0fff4" stroke-opacity=".10"/>
-  <path d="M638 134H856" stroke="#a5fff0" stroke-opacity=".22" stroke-width="1.2"/>
-  <rect x="637" y="151" width="63" height="62" rx="15" fill="url(#iconFill)" stroke="#66dfcf" stroke-opacity=".12"/>
-  <g transform="translate(651 161)" stroke="#67ead5" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
-    <path d="M4 30V19A15 15 0 0 1 34 19V30"/>
-    <rect x="1" y="25" width="8" height="13" rx="3"/><rect x="29" y="25" width="8" height="13" rx="3"/>
-    <path d="M34 36C33 42 27 44 20 44H17"/>
-    <circle cx="16" cy="44" r="2" fill="#67ead5" stroke="none"/>
+  <rect x="615" y="124" width="220" height="78" rx="18" fill="url(#cardFill)" stroke="url(#cardStroke)" stroke-width="1.5"/>
+  <rect x="616" y="125" width="218" height="76" rx="17" stroke="#c0fff4" stroke-opacity=".10"/>
+  <path d="M636 125H815" stroke="#a5fff0" stroke-opacity=".22" stroke-width="1.1"/>
+  <rect x="632" y="140" width="46" height="46" rx="12" fill="url(#iconFill)" stroke="#66dfcf" stroke-opacity=".14"/>
+  <g transform="translate(641 147)" stroke="#80f2df" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M4 23V15A11 11 0 0 1 26 15V23"/>
+    <rect x="1" y="20" width="6" height="10" rx="2.5"/><rect x="23" y="20" width="6" height="10" rx="2.5"/>
+    <path d="M26 29C25 35 20 37 15 37H13"/>
+    <circle cx="12" cy="37" r="1.8" fill="#80f2df" stroke="none"/>
   </g>
-  <text x="716" y="170" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="18" font-weight="700">Customer</text>
-  <text x="716" y="194" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="18" font-weight="700">Experience</text>
-  <text x="716" y="216" fill="#a9c1cb" font-family="Arial,sans-serif" font-size="13">NPS · CSAT · Service Quality</text>
+  <text x="692" y="155" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="15" font-weight="700">Customer</text>
+  <text x="692" y="174" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="15" font-weight="700">Experience</text>
+  <text x="692" y="191" fill="#a9c1cb" font-family="Arial,sans-serif" font-size="9.8">NPS · CSAT · Service Quality</text>
 </g>
 
-<!-- Data and performance glass card -->
+<!-- Data and performance -->
 <g filter="url(#cardShadow)">
-  <rect x="25" y="391" width="277" height="104" rx="22" fill="url(#cardFill)" stroke="url(#cardStroke)" stroke-width="1.5"/>
-  <rect x="26" y="392" width="275" height="102" rx="21" stroke="#c0fff4" stroke-opacity=".10"/>
-  <path d="M48 393H278" stroke="#a5fff0" stroke-opacity=".22" stroke-width="1.2"/>
-  <rect x="48" y="412" width="63" height="62" rx="15" fill="url(#iconFill)" stroke="#66dfcf" stroke-opacity=".12"/>
-  <g transform="translate(63 424)" fill="#67ead5">
-    <rect x="0" y="25" width="9" height="17" rx="2"/><rect x="18" y="14" width="9" height="28" rx="2"/><rect x="36" y="1" width="9" height="41" rx="2"/>
+  <rect x="78" y="342" width="225" height="82" rx="18" fill="url(#cardFill)" stroke="url(#cardStroke)" stroke-width="1.5"/>
+  <rect x="79" y="343" width="223" height="80" rx="17" stroke="#c0fff4" stroke-opacity=".10"/>
+  <path d="M99 343H282" stroke="#a5fff0" stroke-opacity=".22" stroke-width="1.1"/>
+  <rect x="95" y="360" width="46" height="46" rx="12" fill="url(#iconFill)" stroke="#66dfcf" stroke-opacity=".14"/>
+  <g transform="translate(106 370)" fill="#80f2df">
+    <rect x="0" y="19" width="7" height="17" rx="1.8"/><rect x="13" y="11" width="7" height="25" rx="1.8"/><rect x="26" y="1" width="7" height="35" rx="1.8"/>
   </g>
-  <text x="127" y="432" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="18" font-weight="700">Data &amp;</text>
-  <text x="127" y="456" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="18" font-weight="700">Performance</text>
-  <text x="127" y="481" fill="#a9c1cb" font-family="Arial,sans-serif" font-size="13">KPI · Analytics · Improvement</text>
+  <text x="156" y="375" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="15" font-weight="700">Data &amp;</text>
+  <text x="156" y="394" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="15" font-weight="700">Performance</text>
+  <text x="156" y="414" fill="#a9c1cb" font-family="Arial,sans-serif" font-size="9.8">KPI · Analytics · Improvement</text>
 </g>
 
-<!-- Technology and innovation glass card -->
+<!-- Technology and innovation -->
 <g filter="url(#cardShadow)">
-  <rect x="598" y="413" width="292" height="105" rx="23" fill="url(#cardFill)" stroke="url(#cardStroke)" stroke-width="1.5"/>
-  <rect x="599" y="414" width="290" height="103" rx="22" stroke="#c0fff4" stroke-opacity=".10"/>
-  <path d="M622 415H866" stroke="#a5fff0" stroke-opacity=".22" stroke-width="1.2"/>
-  <rect x="621" y="435" width="64" height="62" rx="15" fill="url(#iconFill)" stroke="#66dfcf" stroke-opacity=".12"/>
-  <g transform="translate(635 447)" stroke="#67ead5" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" fill="none">
-    <path d="M18 1 36 11 18 21 0 11Z"/><path d="m0 22 18 10 18-10M0 32 18 42 36 32"/>
+  <rect x="596" y="358" width="235" height="82" rx="18" fill="url(#cardFill)" stroke="url(#cardStroke)" stroke-width="1.5"/>
+  <rect x="597" y="359" width="233" height="80" rx="17" stroke="#c0fff4" stroke-opacity=".10"/>
+  <path d="M617 359H810" stroke="#a5fff0" stroke-opacity=".22" stroke-width="1.1"/>
+  <rect x="613" y="376" width="46" height="46" rx="12" fill="url(#iconFill)" stroke="#66dfcf" stroke-opacity=".14"/>
+  <g transform="translate(624 386)" stroke="#80f2df" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <path d="m12 0 22 12-22 12L0 12Z"/><path d="m0 22 12 7 12-7M0 29l12 7 12-7"/>
   </g>
-  <text x="702" y="454" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="18" font-weight="700">Technology &amp;</text>
-  <text x="702" y="478" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="18" font-weight="700">Innovation</text>
-  <text x="702" y="501" fill="#a9c1cb" font-family="Arial,sans-serif" font-size="13">AI · Automation · Digital Products</text>
+  <text x="674" y="391" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="15" font-weight="700">Technology &amp;</text>
+  <text x="674" y="410" fill="#f3fbfa" font-family="Arial,sans-serif" font-size="15" font-weight="700">Innovation</text>
+  <text x="674" y="429" fill="#a9c1cb" font-family="Arial,sans-serif" font-size="9.6">AI · Automation · Digital Products</text>
 </g>
 </svg>
