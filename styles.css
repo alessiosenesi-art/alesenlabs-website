@@ -584,3 +584,153 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
   .products-hero h1 { font-size:clamp(40px,10.5vw,54px); letter-spacing:-2.5px; }
   .product-cards,.product-cards-three { grid-template-columns:minmax(0,1fr); }
 }
+
+
+/* Mobile-only refinement: correct the real mode-switch selector and mobile navigation */
+@media (max-width: 850px) {
+  .nav-group {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .nav-group > a {
+    min-width: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    height: 70px;
+    gap: 10px;
+  }
+  .header .brand {
+    flex: 1 1 auto;
+    min-width: 0;
+    font-size: clamp(17px, 5vw, 19px);
+  }
+  .menu-toggle {
+    display: grid;
+    place-items: center;
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+    margin-right: -8px;
+  }
+
+  /* The HTML uses .mode-switch (not .mode-switcher or .mode-tabs). */
+  .mode-switch {
+    width: calc(100% - 36px);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin: 16px auto 0;
+  }
+  .mode-tab {
+    width: 100%;
+    min-width: 0;
+    min-height: 70px;
+    justify-content: flex-start;
+    gap: 7px;
+    padding: 9px 8px;
+  }
+  .mode-tab-icon {
+    width: 29px;
+    height: 29px;
+    flex: 0 0 29px;
+  }
+  .mode-tab-icon.mode-tab-asl,
+  .mode-tab-icon.mode-tab-asl img {
+    width: 29px;
+    height: 29px;
+  }
+  .mode-tab-copy {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+  .mode-tab-copy strong {
+    font-size: clamp(10px, 2.9vw, 11px);
+    line-height: 1.2;
+    overflow-wrap: normal;
+  }
+  .mode-tab-copy small {
+    font-size: clamp(7px, 2vw, 8px);
+    line-height: 1.25;
+    white-space: normal;
+  }
+
+  /* Stack navigation links so they cannot spill outside the mobile menu. */
+  .nav {
+    top: 69px;
+    left: 0;
+    right: 0;
+    width: auto;
+    max-width: none;
+    max-height: calc(100vh - 80px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 12px 18px 18px;
+    gap: 0;
+  }
+  .nav-group {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    min-width: 0;
+    gap: 0;
+  }
+  .nav-group[hidden] {
+    display: none !important;
+  }
+  .nav-group > a:not(.nav-cta) {
+    display: block;
+    padding: 12px 4px;
+    border-bottom: 1px solid var(--line);
+    font-size: 14px;
+    line-height: 1.35;
+  }
+  .nav-group .nav-cta {
+    margin-top: 12px;
+    padding: 12px 14px;
+    text-align: center;
+  }
+
+  .view-panel,
+  .products-hero,
+  .product-visual,
+  .product-section,
+  .studio-section {
+    min-width: 0;
+  }
+  .products-hero {
+    min-height: 0;
+    gap: 12px;
+    padding-top: 34px;
+    padding-bottom: 22px;
+  }
+  .product-visual {
+    width: 100%;
+    min-height: clamp(280px, 86vw, 340px);
+    overflow: hidden;
+  }
+  .product-visual-orbit.orbit-back {
+    width: min(420px, 120vw);
+    height: min(420px, 120vw);
+  }
+  .product-visual-orbit.orbit-front {
+    width: min(520px, 145vw);
+    height: min(184px, 52vw);
+  }
+  .device-laptop {
+    width: calc(100% - 14px);
+    margin-inline: auto;
+    transform: perspective(1100px) rotateY(-7deg) rotateX(2deg);
+  }
+  .laptop-screen-shell {
+    height: clamp(205px, 63vw, 258px);
+  }
+  .device-phone {
+    right: 0;
+    bottom: 10px;
+    transform: scale(.88);
+    transform-origin: bottom right;
+  }
+}
