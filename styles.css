@@ -526,3 +526,116 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
   .mode-tab-icon.mode-tab-asl{width:31px;height:29px;flex-basis:31px}
   .mode-tab-icon.mode-tab-asl img{width:31px;height:29px}
 }
+
+
+/* Mobile responsive pass — prevent clipped text, collisions and horizontal overflow */
+@media (max-width: 700px) {
+  html, body { width:100%; max-width:100%; overflow-x:clip; }
+  .wrap, .header, .hero.wrap { width:calc(100% - 36px); max-width:100%; }
+  .header { height:68px; gap:12px; }
+  .brand { min-width:0; max-width:calc(100% - 52px); font-size:19px; letter-spacing:-.7px; }
+  .brand-profile { white-space:nowrap; }
+  .menu-toggle { flex:0 0 36px; width:36px; height:40px; display:grid; place-items:center; }
+  .nav { left:-18px; right:-18px; top:67px; max-width:calc(100vw); }
+  .nav-group { width:100%; min-width:0; }
+  .nav-group a { min-width:0; overflow-wrap:anywhere; }
+  .mode-switch { width:calc(100% - 36px); gap:8px; margin-top:16px; }
+  .mode-tab { min-width:0; min-height:66px; padding:9px 8px; gap:7px; justify-content:flex-start; }
+  .mode-tab-icon { width:25px; height:25px; flex:0 0 25px; font-size:20px; }
+  .mode-tab-icon svg { width:23px; height:23px; }
+  .mode-tab-icon.mode-tab-asl, .mode-tab-icon.mode-tab-asl img { width:27px; height:27px; flex-basis:27px; }
+  .mode-tab-copy { min-width:0; gap:3px; }
+  .mode-tab-copy strong { font-size:11px; line-height:1.2; overflow-wrap:anywhere; }
+  .mode-tab-copy small { font-size:7px; line-height:1.25; letter-spacing:0; overflow-wrap:anywhere; }
+  .hero.wrap { grid-template-columns:minmax(0,1fr); gap:0; padding-top:54px; padding-bottom:36px; }
+  .hero-copy { min-width:0; max-width:100%; }
+  .hero .eyebrow, .products-hero .eyebrow { font-size:9px; letter-spacing:1.45px; line-height:1.5; }
+  .hero h1 { max-width:100%; font-size:clamp(43px,11.4vw,56px); line-height:1.04; letter-spacing:-2.8px; overflow-wrap:normal; }
+  .hero .intro, .products-hero .intro { max-width:100%; font-size:14px; line-height:1.75; overflow-wrap:anywhere; }
+  .actions { align-items:flex-start; gap:14px 18px; flex-wrap:wrap; }
+  .actions .btn { max-width:100%; white-space:normal; }
+  .quiet-link { min-width:0; overflow-wrap:anywhere; }
+  .hero-tags { margin-top:30px; gap:7px; flex-wrap:wrap; font-size:7px; letter-spacing:.75px; line-height:1.6; }
+  .hero-art { width:100%; max-width:100%; margin:22px auto 0; overflow:hidden; }
+  .capabilities-visual { width:100%; max-width:100%; margin:0; }
+  .capabilities-artwork { width:100%; max-width:100%; height:auto; transform:none; }
+  .ticker { max-width:100%; }
+  .section { padding-top:66px; padding-bottom:64px; }
+  .kicker { font-size:9px; letter-spacing:1.45px; line-height:1.55; overflow-wrap:anywhere; }
+  .about-grid { grid-template-columns:minmax(0,1fr); gap:23px; margin-top:28px; }
+  .section h2, .section-head h2 { max-width:100%; font-size:clamp(34px,9vw,42px); line-height:1.08; letter-spacing:-1.7px; overflow-wrap:normal; }
+  .about-copy, .about-copy p { min-width:0; max-width:100%; overflow-wrap:anywhere; }
+  .about-copy .lead { font-size:16px; line-height:1.65; }
+  .metrics { grid-template-columns:repeat(2,minmax(0,1fr)) !important; column-gap:16px; row-gap:22px; margin-top:38px; padding-top:23px; }
+  .metrics>div { min-width:0; grid-template-rows:auto auto; row-gap:7px; }
+  .metrics strong { min-width:0; width:100%; height:auto; min-height:34px; font-size:28px; line-height:1.1; white-space:normal; overflow-wrap:anywhere; }
+  .metrics strong.metric-words { font-size:clamp(15px,4.2vw,18px); letter-spacing:-.45px; }
+  .metrics small { min-width:0; min-height:0; font-size:8px; line-height:1.5; letter-spacing:.75px; overflow-wrap:anywhere; }
+  .expertise-compact { padding-top:60px; padding-bottom:60px; }
+  .expertise-compact .section-head { margin:25px 0 25px; }
+  .expertise-compact .section-head p { max-width:100%; margin-top:13px; }
+  .expertise-tiles { grid-template-columns:minmax(0,1fr); gap:9px; }
+  .expertise-tile { min-width:0; grid-template-columns:36px minmax(0,1fr) 24px; padding:13px; }
+  .tile-copy strong, .tile-copy em { overflow-wrap:anywhere; }
+  .education .section-head { margin:25px 0 24px; }
+  .education-grid { grid-template-columns:minmax(0,1fr); gap:10px; }
+  .education-card, .education-wide { grid-column:auto; min-width:0; width:100%; padding:19px 17px; }
+  .education-card h3 { font-size:18px; line-height:1.3; overflow-wrap:anywhere; }
+  .education-card p, .education-card>small { overflow-wrap:anywhere; }
+  .credential-list { display:grid; grid-template-columns:minmax(0,1fr); gap:7px; }
+  .credential-list span { min-width:0; overflow-wrap:anywhere; }
+  .products-hero { width:calc(100% - 36px); grid-template-columns:minmax(0,1fr); gap:8px; padding-top:48px; padding-bottom:25px; }
+  .products-hero-copy { min-width:0; max-width:100%; }
+  .products-hero h1 { max-width:100%; font-size:clamp(42px,10.5vw,54px); line-height:1.05; letter-spacing:-2.7px; overflow-wrap:normal; }
+  .product-visual { width:100%; min-width:0; min-height:clamp(245px,72vw,315px); margin:0 auto; overflow:hidden; }
+  .product-visual-orbit.orbit-back { width:min(72vw,270px); height:min(72vw,270px); }
+  .product-visual-orbit.orbit-front { width:min(88vw,330px); height:min(34vw,125px); }
+  .device-laptop { width:92%; max-width:100%; margin-left:-3%; transform:perspective(1000px) rotateY(-5deg) rotateX(1deg); }
+  .laptop-screen-shell { width:89%; height:clamp(165px,53vw,210px); padding:6px; }
+  .laptop-screen { min-width:0; padding:7px 6px; }
+  .laptop-topbar { min-width:0; gap:4px; }
+  .laptop-brand { min-width:0; }
+  .laptop-search { min-width:12px; }
+  .laptop-workspace { min-width:0; grid-template-columns:14px minmax(0,1fr); gap:5px; }
+  .laptop-app-area, .laptop-apps, .laptop-app { min-width:0; }
+  .laptop-app { padding:5px 2px; }
+  .laptop-app img { width:clamp(25px,9vw,38px); height:clamp(25px,9vw,38px); }
+  .laptop-app strong { max-width:100%; font-size:clamp(5px,1.8vw,7px); overflow-wrap:anywhere; }
+  .laptop-app small { max-width:100%; overflow-wrap:anywhere; }
+  .device-phone { right:0; bottom:8px; width:clamp(70px,22vw,86px); height:clamp(145px,44vw,174px); }
+  .phone-screen { min-width:0; padding-inline:4px; }
+  .phone-brand, .phone-brand>span, .phone-app { min-width:0; max-width:100%; }
+  .phone-brand strong, .phone-brand small, .phone-app span { max-width:100%; overflow:hidden; text-overflow:ellipsis; }
+  .product-section { padding-top:40px; padding-bottom:52px; }
+  .product-section .section-head { margin:25px 0; }
+  .product-cards, .product-cards-three { grid-template-columns:minmax(0,1fr); width:100%; max-width:100%; gap:11px; }
+  .product-card { min-width:0; width:100%; padding:19px 16px; }
+  .product-card-head { min-width:0; gap:10px; }
+  .product-card-wordmark { max-width:calc(100% - 34px); }
+  .product-card>p { overflow-wrap:anywhere; }
+  .product-tags { min-width:0; }
+  .product-tags span { max-width:100%; overflow-wrap:anywhere; }
+  .studio-section { width:calc(100% - 36px); min-width:0; grid-template-columns:minmax(0,1fr); gap:15px; padding:20px 17px; margin-bottom:52px; }
+  .studio-copy, .studio-copy p { min-width:0; overflow-wrap:anywhere; }
+  .approach-grid { grid-template-columns:minmax(0,1fr); gap:9px; }
+  .approach-grid article { min-width:0; padding:19px 17px; }
+  .contact-wrap { width:calc(100% - 36px); padding-top:50px; padding-bottom:55px; }
+  .contact-body { min-width:0; max-width:100%; margin-top:25px; }
+  .contact-body h2 { max-width:100%; font-size:clamp(37px,10vw,46px); line-height:1.08; letter-spacing:-2px; overflow-wrap:normal; }
+  .contact-body p { max-width:100%; overflow-wrap:anywhere; }
+  .contact-decoration { right:-170px; }
+  .footer { width:calc(100% - 36px); min-width:0; gap:12px; }
+  .footer>* { min-width:0; max-width:100%; overflow-wrap:anywhere; }
+}
+@media (max-width:390px) {
+  .wrap, .header, .hero.wrap, .products-hero, .contact-wrap, .footer { width:calc(100% - 30px); }
+  .mode-switch { width:calc(100% - 30px); gap:6px; }
+  .mode-tab { padding:8px 6px; gap:5px; }
+  .mode-tab-copy strong { font-size:10px; }
+  .mode-tab-copy small { font-size:6px; }
+  .hero h1 { font-size:clamp(40px,11.2vw,46px); letter-spacing:-2.5px; }
+  .metrics { column-gap:12px; }
+  .metrics strong.metric-words { font-size:15px; }
+  .education-card { padding-inline:15px; }
+  .device-laptop { width:94%; }
+}
