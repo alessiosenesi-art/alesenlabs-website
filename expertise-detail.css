@@ -44,3 +44,12 @@
  .detail-next{display:block;padding-top:36px}
  .detail-next-links{margin-top:20px;flex-direction:column;gap:13px}
 }
+
+@media(max-width:390px){
+  .detail-shell{width:calc(100% - 30px)}
+  .detail-heading h1{font-size:clamp(35px,10.5vw,42px);letter-spacing:-2.2px;overflow-wrap:anywhere}
+  .detail-tagline,.detail-lead,.detail-focus-card p,.detail-approach p{overflow-wrap:anywhere}
+  .detail-approach{padding:22px 17px}
+  .detail-approach h2{font-size:21px;overflow-wrap:anywhere}
+  .detail-next h2{font-size:22px;overflow-wrap:anywhere}
+}
